@@ -35,7 +35,8 @@
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -64,7 +65,8 @@
     "leetcode/0079-word-search",
     "leetcode/0091-decode-ways",
     "leetcode/0097-interleaving-string",
-    "leetcode/0125-valid-palindrome"
+    "leetcode/0125-valid-palindrome",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Dynamic Programming": [
     "leetcode/0005-longest-palindromic-substring",
@@ -174,7 +176,8 @@
     "leetcode/0763-partition-labels",
     "leetcode/2013-detect-squares",
     "leetcode/0621-task-scheduler",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",
@@ -185,7 +188,8 @@
     "leetcode/2583-kth-largest-sum-in-a-binary-tree",
     "leetcode/0621-task-scheduler",
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Recursion": [
     "leetcode/0050-powx-n"
@@ -247,7 +251,8 @@
   "Counting": [
     "leetcode/2013-detect-squares",
     "leetcode/0621-task-scheduler",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Data Stream": [
     "leetcode/2013-detect-squares"
@@ -256,13 +261,18 @@
     "leetcode/1046-last-stone-weight",
     "leetcode/0621-task-scheduler",
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements"
   ],
   "Bucket Sort": [
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
+  ],
+  "Trie": [
+    "leetcode/0692-top-k-frequent-words"
   ]
 }

@@ -787,5 +787,24 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-30T08:41:09.822Z"
+  },
+  {
+    "folderId": "leetcode/0692-top-k-frequent-words",
+    "frontendId": "692",
+    "title": "Top K Frequent Words",
+    "slug": "top-k-frequent-words",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Trie",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Bucket Sort",
+      "Counting"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-11-30T09:09:56.472Z"
   }
 ]

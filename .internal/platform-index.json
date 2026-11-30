@@ -54,6 +54,7 @@
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0692-top-k-frequent-words"
   ]
 }

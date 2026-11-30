@@ -1,0 +1,27 @@
+{
+  "platform": "leetcode",
+  "problemId": "692",
+  "frontendId": "692",
+  "title": "Top K Frequent Words",
+  "slug": "top-k-frequent-words",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Trie",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "3 ms",
+  "memory": "19.5 MB",
+  "submissionId": "2206339110",
+  "acceptedAt": "2026-11-30T09:09:56.472Z",
+  "updatedAt": "2026-11-30T09:09:57.570Z",
+  "url": "https://leetcode.com/problems/top-k-frequent-words/",
+  "version": 1
+}
