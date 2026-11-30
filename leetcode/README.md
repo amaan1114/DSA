@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**53** problems solved — 9 Easy · 42 Medium · 2 Hard
+**54** problems solved — 9 Easy · 43 Medium · 2 Hard
 
 ## Contents
 
@@ -47,6 +47,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | Two Pointers, String |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Array, Math, Sorting |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
@@ -84,7 +85,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (42)
+### Medium (43)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -116,6 +117,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Array, Math, Sorting |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
@@ -141,7 +143,7 @@
 ## By Topic
 
 <details>
-<summary>Array (34)</summary>
+<summary>Array (35)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -167,6 +169,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
@@ -338,11 +341,12 @@
 </details>
 
 <details>
-<summary>Divide and Conquer (1)</summary>
+<summary>Divide and Conquer (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 
 </details>
 
@@ -429,10 +433,11 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (2)</summary>
+<summary>Heap (Priority Queue) (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 
@@ -508,6 +513,15 @@
 </details>
 
 <details>
+<summary>Quickselect (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Recursion (1)</summary>
 
 | # | Title | Difficulty |
@@ -535,11 +549,12 @@
 </details>
 
 <details>
-<summary>Sorting (7)</summary>
+<summary>Sorting (8)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
@@ -626,7 +641,7 @@
 ## By Language
 
 <details>
-<summary>python3 (53)</summary>
+<summary>python3 (54)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -663,6 +678,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
@@ -690,6 +706,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-11-30 |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-11-19 |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-11-18 |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | 2026-11-18 |
@@ -704,4 +721,3 @@
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium | 2026-11-07 |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium | 2026-11-06 |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium | 2026-11-06 |
-| 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-11-06 |
