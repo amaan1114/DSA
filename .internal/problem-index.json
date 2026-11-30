@@ -806,5 +806,24 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-30T09:09:56.472Z"
+  },
+  {
+    "folderId": "leetcode/0973-k-closest-points-to-origin",
+    "frontendId": "973",
+    "title": "K Closest Points to Origin",
+    "slug": "k-closest-points-to-origin",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Math",
+      "Divide and Conquer",
+      "Geometry",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Quickselect",
+      "K-D Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-11-30T13:32:23.562Z"
   }
 ]

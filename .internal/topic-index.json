@@ -36,7 +36,8 @@
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
-    "leetcode/0692-top-k-frequent-words"
+    "leetcode/0692-top-k-frequent-words",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -46,7 +47,8 @@
   "Divide and Conquer": [
     "leetcode/0004-median-of-two-sorted-arrays",
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Two Pointers": [
     "leetcode/0005-longest-palindromic-substring",
@@ -96,7 +98,8 @@
     "leetcode/0066-plus-one",
     "leetcode/0462-minimum-moves-to-equal-array-elements-ii",
     "leetcode/0062-unique-paths",
-    "leetcode/3736-minimum-moves-to-equal-array-elements-iii"
+    "leetcode/3736-minimum-moves-to-equal-array-elements-iii",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -189,7 +192,8 @@
     "leetcode/0621-task-scheduler",
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
-    "leetcode/0692-top-k-frequent-words"
+    "leetcode/0692-top-k-frequent-words",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Recursion": [
     "leetcode/0050-powx-n"
@@ -262,11 +266,13 @@
     "leetcode/0621-task-scheduler",
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
-    "leetcode/0692-top-k-frequent-words"
+    "leetcode/0692-top-k-frequent-words",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",
-    "leetcode/0347-top-k-frequent-elements"
+    "leetcode/0347-top-k-frequent-elements",
+    "leetcode/0973-k-closest-points-to-origin"
   ],
   "Bucket Sort": [
     "leetcode/0347-top-k-frequent-elements",
@@ -274,5 +280,11 @@
   ],
   "Trie": [
     "leetcode/0692-top-k-frequent-words"
+  ],
+  "Geometry": [
+    "leetcode/0973-k-closest-points-to-origin"
+  ],
+  "K-D Tree": [
+    "leetcode/0973-k-closest-points-to-origin"
   ]
 }

@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**56** problems solved — 9 Easy · 45 Medium · 2 Hard
+**57** problems solved — 9 Easy · 46 Medium · 2 Hard
 
 ## Contents
 
@@ -60,6 +60,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | Array, Heap (Priority Queue) |
@@ -87,7 +88,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (45)
+### Medium (46)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -129,6 +130,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Hash Table, Two Pointers, String, Greedy |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
@@ -147,7 +149,7 @@
 ## By Topic
 
 <details>
-<summary>Array (37)</summary>
+<summary>Array (38)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -181,6 +183,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
@@ -359,13 +362,14 @@
 </details>
 
 <details>
-<summary>Divide and Conquer (3)</summary>
+<summary>Divide and Conquer (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 
 </details>
 
@@ -398,6 +402,15 @@
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
+
+</details>
+
+<details>
+<summary>Geometry (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 
 </details>
 
@@ -454,7 +467,7 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (5)</summary>
+<summary>Heap (Priority Queue) (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -462,6 +475,7 @@
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 
 </details>
@@ -472,6 +486,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>K-D Tree (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 
 </details>
 
@@ -494,7 +517,7 @@
 </details>
 
 <details>
-<summary>Math (8)</summary>
+<summary>Math (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -504,6 +527,7 @@
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Easy |
 
@@ -536,12 +560,13 @@
 </details>
 
 <details>
-<summary>Quickselect (2)</summary>
+<summary>Quickselect (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 
 </details>
 
@@ -573,7 +598,7 @@
 </details>
 
 <details>
-<summary>Sorting (10)</summary>
+<summary>Sorting (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -584,6 +609,7 @@
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 2583 | [Kth Largest Sum in a Binary Tree](2583-kth-largest-sum-in-a-binary-tree/README.md) | Medium |
@@ -677,7 +703,7 @@
 ## By Language
 
 <details>
-<summary>python3 (56)</summary>
+<summary>python3 (57)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -727,6 +753,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
@@ -744,6 +771,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | 2026-11-30 |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | 2026-11-30 |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | 2026-11-30 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-11-30 |
@@ -758,4 +786,3 @@
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium | 2026-11-10 |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium | 2026-11-09 |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium | 2026-11-08 |
-| 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium | 2026-11-07 |
