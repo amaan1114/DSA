@@ -1,0 +1,27 @@
+{
+  "platform": "leetcode",
+  "problemId": "347",
+  "frontendId": "347",
+  "title": "Top K Frequent Elements",
+  "slug": "top-k-frequent-elements",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "5 ms",
+  "memory": "22.8 MB",
+  "submissionId": "2206322523",
+  "acceptedAt": "2026-11-30T08:41:09.822Z",
+  "updatedAt": "2026-11-30T08:41:11.518Z",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "version": 1
+}
