@@ -825,5 +825,22 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-30T13:32:23.562Z"
+  },
+  {
+    "folderId": "leetcode/0658-find-k-closest-elements",
+    "frontendId": "658",
+    "title": "Find K Closest Elements",
+    "slug": "find-k-closest-elements",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Sliding Window",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-01T05:30:02.113Z"
   }
 ]

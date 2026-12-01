@@ -37,12 +37,14 @@
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
-    "leetcode/0973-k-closest-points-to-origin"
+    "leetcode/0973-k-closest-points-to-origin",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
     "leetcode/0074-search-a-2d-matrix",
-    "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree"
+    "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "Divide and Conquer": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -55,7 +57,8 @@
     "leetcode/0011-container-with-most-water",
     "leetcode/0567-permutation-in-string",
     "leetcode/0763-partition-labels",
-    "leetcode/0125-valid-palindrome"
+    "leetcode/0125-valid-palindrome",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "String": [
     "leetcode/0005-longest-palindromic-substring",
@@ -193,7 +196,8 @@
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
-    "leetcode/0973-k-closest-points-to-origin"
+    "leetcode/0973-k-closest-points-to-origin",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "Recursion": [
     "leetcode/0050-powx-n"
@@ -208,7 +212,8 @@
     "leetcode/0054-spiral-matrix"
   ],
   "Sliding Window": [
-    "leetcode/0567-permutation-in-string"
+    "leetcode/0567-permutation-in-string",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "String Matching": [
     "leetcode/0572-subtree-of-another-tree"
@@ -267,7 +272,8 @@
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
-    "leetcode/0973-k-closest-points-to-origin"
+    "leetcode/0973-k-closest-points-to-origin",
+    "leetcode/0658-find-k-closest-elements"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",

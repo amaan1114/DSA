@@ -56,6 +56,7 @@
     "leetcode/0215-kth-largest-element-in-an-array",
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
-    "leetcode/0973-k-closest-points-to-origin"
+    "leetcode/0973-k-closest-points-to-origin",
+    "leetcode/0658-find-k-closest-elements"
   ]
 }
