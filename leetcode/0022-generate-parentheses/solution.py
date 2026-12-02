@@ -1,36 +1,35 @@
-# Runtime: 95 ms
-# Memory: 19.4 MB
+# Runtime: 89 ms
+# Memory: 19.3 MB
 
 class Solution:
     def generateParenthesis(self, n: int) -> list[str]:
-        def check(par):
-            arr=[]
-            for i in par:
-                if(len(arr)==0):
-                    arr.append(i)
+        def checkParenthesis(arr):
+            stack = []
+            for i in arr:
+                if(len(stack)!=0 and (i==')' and stack[-1]=='(')):
+                    stack.pop()
                     continue
-                if(arr[-1]=='(' and i==')'):
-                    arr.pop()
-                else:
-                    arr.append(i)
-            if(len(arr)==0):
+                stack.append(i)
+            if(len(stack)==0):
                 return True
             else:
                 return False
-                        
-        ans = []
-        bracks=[]
-        string="()"
+        ans=[]
+        s='()'
 
         def back(arr,string):
             if(len(arr)==n*2):
-                if(check(arr)):
+                if(checkParenthesis(arr)):
                     ans.append("".join(arr))
                 return
             for i in string:
                 arr.append(i)
                 back(arr,string)
                 arr.pop()
-        back([],string)
+        back([],s)
 
         return ans
+
+                
+                
+
