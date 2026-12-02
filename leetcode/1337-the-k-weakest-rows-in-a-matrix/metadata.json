@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "1463",
+  "frontendId": "1337",
+  "title": "The K Weakest Rows in a Matrix",
+  "slug": "the-k-weakest-rows-in-a-matrix",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.9 MB",
+  "submissionId": "2207723890",
+  "acceptedAt": "2026-12-02T07:19:03.392Z",
+  "updatedAt": "2026-12-02T07:19:04.738Z",
+  "url": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/",
+  "version": 1
+}

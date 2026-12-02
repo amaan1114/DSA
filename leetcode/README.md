@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**58** problems solved — 9 Easy · 47 Medium · 2 Hard
+**59** problems solved — 10 Easy · 47 Medium · 2 Hard
 
 ## Contents
 
@@ -66,6 +66,7 @@
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium | Array, Greedy, Sorting, Counting Sort |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium | Array, Hash Table, Design, Counting, Data Stream |
@@ -75,7 +76,7 @@
 
 ## By Difficulty
 
-### Easy (9)
+### Easy (10)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -87,6 +88,7 @@
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
 ### Medium (47)
@@ -151,7 +153,7 @@
 ## By Topic
 
 <details>
-<summary>Array (39)</summary>
+<summary>Array (40)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -190,6 +192,7 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -213,13 +216,14 @@
 </details>
 
 <details>
-<summary>Binary Search (4)</summary>
+<summary>Binary Search (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard |
 | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
 
 </details>
@@ -471,7 +475,7 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (7)</summary>
+<summary>Heap (Priority Queue) (8)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -482,6 +486,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 
 </details>
 
@@ -539,7 +544,7 @@
 </details>
 
 <details>
-<summary>Matrix (9)</summary>
+<summary>Matrix (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -552,6 +557,7 @@
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 
 </details>
 
@@ -604,7 +610,7 @@
 </details>
 
 <details>
-<summary>Sorting (12)</summary>
+<summary>Sorting (13)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -618,6 +624,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 2583 | [Kth Largest Sum in a Binary Tree](2583-kth-largest-sum-in-a-binary-tree/README.md) | Medium |
 
@@ -711,7 +718,7 @@
 ## By Language
 
 <details>
-<summary>python3 (58)</summary>
+<summary>python3 (59)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -767,6 +774,7 @@
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
@@ -780,6 +788,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | 2026-12-02 |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | 2026-12-01 |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | 2026-11-30 |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | 2026-11-30 |
@@ -794,4 +803,3 @@
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | 2026-11-12 |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | 2026-11-11 |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium | 2026-11-10 |
-| 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium | 2026-11-09 |

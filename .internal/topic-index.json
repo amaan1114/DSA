@@ -38,13 +38,15 @@
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0973-k-closest-points-to-origin",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
     "leetcode/0074-search-a-2d-matrix",
     "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ],
   "Divide and Conquer": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -160,7 +162,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/0063-unique-paths-ii",
     "leetcode/0074-search-a-2d-matrix",
-    "leetcode/0079-word-search"
+    "leetcode/0079-word-search",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ],
   "Backtracking": [
     "leetcode/0022-generate-parentheses",
@@ -197,7 +200,8 @@
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0973-k-closest-points-to-origin",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ],
   "Recursion": [
     "leetcode/0050-powx-n"
@@ -273,7 +277,8 @@
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0973-k-closest-points-to-origin",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",

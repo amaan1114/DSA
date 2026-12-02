@@ -57,6 +57,7 @@
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0973-k-closest-points-to-origin",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/1337-the-k-weakest-rows-in-a-matrix"
   ]
 }

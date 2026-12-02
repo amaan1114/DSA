@@ -842,5 +842,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-01T05:30:02.113Z"
+  },
+  {
+    "folderId": "leetcode/1337-the-k-weakest-rows-in-a-matrix",
+    "frontendId": "1337",
+    "title": "The K Weakest Rows in a Matrix",
+    "slug": "the-k-weakest-rows-in-a-matrix",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Binary Search",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Matrix"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T07:19:03.392Z"
   }
 ]
