@@ -73,7 +73,8 @@
     "leetcode/0091-decode-ways",
     "leetcode/0097-interleaving-string",
     "leetcode/0125-valid-palindrome",
-    "leetcode/0692-top-k-frequent-words"
+    "leetcode/0692-top-k-frequent-words",
+    "leetcode/0131-palindrome-partitioning"
   ],
   "Dynamic Programming": [
     "leetcode/0005-longest-palindromic-substring",
@@ -90,7 +91,8 @@
     "leetcode/0121-best-time-to-buy-and-sell-stock",
     "leetcode/0097-interleaving-string",
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
-    "leetcode/0123-best-time-to-buy-and-sell-stock-iii"
+    "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
+    "leetcode/0131-palindrome-partitioning"
   ],
   "Manacher": [
     "leetcode/0005-longest-palindromic-substring"
@@ -172,7 +174,8 @@
     "leetcode/0046-permutations",
     "leetcode/0078-subsets",
     "leetcode/0079-word-search",
-    "leetcode/0090-subsets-ii"
+    "leetcode/0090-subsets-ii",
+    "leetcode/0131-palindrome-partitioning"
   ],
   "Bracket Sequences": [
     "leetcode/0022-generate-parentheses"

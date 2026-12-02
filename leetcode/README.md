@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**59** problems solved — 10 Easy · 47 Medium · 2 Hard
+**60** problems solved — 10 Easy · 48 Medium · 2 Hard
 
 ## Contents
 
@@ -46,6 +46,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | Two Pointers, String |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | String, Dynamic Programming, Backtracking |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
@@ -91,7 +92,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (47)
+### Medium (48)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -122,6 +123,7 @@
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
@@ -201,7 +203,7 @@
 </details>
 
 <details>
-<summary>Backtracking (7)</summary>
+<summary>Backtracking (8)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -212,6 +214,7 @@
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 
 </details>
 
@@ -391,7 +394,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (15)</summary>
+<summary>Dynamic Programming (16)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -407,6 +410,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
@@ -631,7 +635,7 @@
 </details>
 
 <details>
-<summary>String (11)</summary>
+<summary>String (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -643,6 +647,7 @@
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0567 | [Permutation in String](0567-permutation-in-string/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
@@ -718,7 +723,7 @@
 ## By Language
 
 <details>
-<summary>python3 (59)</summary>
+<summary>python3 (60)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -754,6 +759,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
@@ -788,6 +794,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | 2026-12-02 |
 | 0022 | [Generate Parentheses](0022-generate-parentheses/README.md) | Medium | 2026-12-02 |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | 2026-12-02 |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | 2026-12-01 |
@@ -802,4 +809,3 @@
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium | 2026-11-16 |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | 2026-11-13 |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | 2026-11-12 |
-| 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | 2026-11-11 |

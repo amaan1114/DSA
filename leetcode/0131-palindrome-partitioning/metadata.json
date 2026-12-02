@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "131",
+  "frontendId": "131",
+  "title": "Palindrome Partitioning",
+  "slug": "palindrome-partitioning",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Backtracking"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "47 ms",
+  "memory": "33.3 MB",
+  "submissionId": "2207746196",
+  "acceptedAt": "2026-12-02T08:01:00.055Z",
+  "updatedAt": "2026-12-02T08:01:01.057Z",
+  "url": "https://leetcode.com/problems/palindrome-partitioning/",
+  "version": 1
+}

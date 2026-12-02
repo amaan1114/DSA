@@ -858,5 +858,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T07:19:03.392Z"
+  },
+  {
+    "folderId": "leetcode/0131-palindrome-partitioning",
+    "frontendId": "131",
+    "title": "Palindrome Partitioning",
+    "slug": "palindrome-partitioning",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Dynamic Programming",
+      "Backtracking"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T08:01:00.055Z"
   }
 ]
