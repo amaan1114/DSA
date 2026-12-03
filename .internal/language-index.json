@@ -61,6 +61,7 @@
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
-    "leetcode/0094-binary-tree-inorder-traversal"
+    "leetcode/0094-binary-tree-inorder-traversal",
+    "leetcode/0144-binary-tree-preorder-traversal"
   ]
 }

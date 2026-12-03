@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**62** problems solved — 11 Easy · 49 Medium · 2 Hard
+**63** problems solved — 12 Easy · 49 Medium · 2 Hard
 
 ## Contents
 
@@ -48,6 +48,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | Two Pointers, String |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | String, Dynamic Programming, Backtracking |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
@@ -79,7 +80,7 @@
 
 ## By Difficulty
 
-### Easy (11)
+### Easy (12)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -87,6 +88,7 @@
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Two Pointers, String |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
@@ -248,13 +250,14 @@
 </details>
 
 <details>
-<summary>Binary Tree (8)</summary>
+<summary>Binary Tree (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
@@ -355,13 +358,14 @@
 </details>
 
 <details>
-<summary>Depth-First Search (9)</summary>
+<summary>Depth-First Search (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
@@ -646,11 +650,12 @@
 </details>
 
 <details>
-<summary>Stack (1)</summary>
+<summary>Stack (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 
 </details>
 
@@ -693,13 +698,14 @@
 </details>
 
 <details>
-<summary>Tree (8)</summary>
+<summary>Tree (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
@@ -744,7 +750,7 @@
 ## By Language
 
 <details>
-<summary>python3 (62)</summary>
+<summary>python3 (63)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -782,6 +788,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
@@ -817,6 +824,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | 2026-12-03 |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | 2026-12-02 |
@@ -831,4 +839,3 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-11-18 |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | 2026-11-18 |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium | 2026-11-17 |
-| 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium | 2026-11-16 |

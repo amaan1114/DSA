@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "144",
+  "frontendId": "144",
+  "title": "Binary Tree Preorder Traversal",
+  "slug": "binary-tree-preorder-traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.1 MB",
+  "submissionId": "2208539426",
+  "acceptedAt": "2026-12-03T09:52:44.115Z",
+  "updatedAt": "2026-12-03T09:52:45.047Z",
+  "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+  "version": 1
+}
