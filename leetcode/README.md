@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**64** problems solved — 13 Easy · 49 Medium · 2 Hard
+**65** problems solved — 13 Easy · 50 Medium · 2 Hard
 
 ## Contents
 
@@ -43,6 +43,7 @@
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium | String, Dynamic Programming |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
@@ -99,7 +100,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (49)
+### Medium (50)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -129,6 +130,7 @@
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | String, Dynamic Programming |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
@@ -252,13 +254,14 @@
 </details>
 
 <details>
-<summary>Binary Tree (10)</summary>
+<summary>Binary Tree (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -289,11 +292,12 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (6)</summary>
+<summary>Breadth-First Search (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -703,13 +707,14 @@
 </details>
 
 <details>
-<summary>Tree (10)</summary>
+<summary>Tree (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -756,7 +761,7 @@
 ## By Language
 
 <details>
-<summary>python3 (64)</summary>
+<summary>python3 (65)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -789,6 +794,7 @@
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
@@ -831,6 +837,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | 2026-12-03 |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | 2026-12-03 |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | 2026-12-03 |
@@ -845,4 +852,3 @@
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | 2026-11-30 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-11-30 |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | 2026-11-19 |
-| 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | 2026-11-18 |

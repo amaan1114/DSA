@@ -933,5 +933,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T09:53:52.086Z"
+  },
+  {
+    "folderId": "leetcode/0103-binary-tree-zigzag-level-order-traversal",
+    "frontendId": "103",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "slug": "binary-tree-zigzag-level-order-traversal",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T10:06:38.601Z"
   }
 ]
