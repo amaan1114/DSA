@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "100",
+  "frontendId": "100",
+  "title": "Same Tree",
+  "slug": "same-tree",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.2 MB",
+  "submissionId": "2208629113",
+  "acceptedAt": "2026-12-03T12:53:44.858Z",
+  "updatedAt": "2026-12-03T12:53:46.368Z",
+  "url": "https://leetcode.com/problems/same-tree/",
+  "version": 1
+}

@@ -124,7 +124,8 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0226-invert-binary-tree",
-    "leetcode/0101-symmetric-tree"
+    "leetcode/0101-symmetric-tree",
+    "leetcode/0100-same-tree"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -139,7 +140,8 @@
     "leetcode/0144-binary-tree-preorder-traversal",
     "leetcode/0145-binary-tree-postorder-traversal",
     "leetcode/0226-invert-binary-tree",
-    "leetcode/0101-symmetric-tree"
+    "leetcode/0101-symmetric-tree",
+    "leetcode/0100-same-tree"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -151,7 +153,8 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0226-invert-binary-tree",
-    "leetcode/0101-symmetric-tree"
+    "leetcode/0101-symmetric-tree",
+    "leetcode/0100-same-tree"
   ],
   "Binary Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -167,7 +170,8 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0226-invert-binary-tree",
-    "leetcode/0101-symmetric-tree"
+    "leetcode/0101-symmetric-tree",
+    "leetcode/0100-same-tree"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",

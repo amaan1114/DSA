@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**68** problems solved — 15 Easy · 51 Medium · 2 Hard
+**69** problems solved — 16 Easy · 51 Medium · 2 Hard
 
 ## Contents
 
@@ -42,6 +42,7 @@
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium | String, Dynamic Programming |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
@@ -85,12 +86,13 @@
 
 ## By Difficulty
 
-### Easy (15)
+### Easy (16)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0066 | [Plus One](0066-plus-one/README.md) | Array, Math |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Two Pointers, String |
@@ -260,12 +262,13 @@
 </details>
 
 <details>
-<summary>Binary Tree (14)</summary>
+<summary>Binary Tree (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
@@ -301,10 +304,11 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (10)</summary>
+<summary>Breadth-First Search (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
@@ -377,13 +381,14 @@
 </details>
 
 <details>
-<summary>Depth-First Search (13)</summary>
+<summary>Depth-First Search (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
@@ -721,12 +726,13 @@
 </details>
 
 <details>
-<summary>Tree (14)</summary>
+<summary>Tree (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
@@ -778,7 +784,7 @@
 ## By Language
 
 <details>
-<summary>python3 (68)</summary>
+<summary>python3 (69)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -810,6 +816,7 @@
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy |
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
@@ -857,6 +864,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0100 | [Same Tree](0100-same-tree/README.md) | Easy | 2026-12-03 |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | 2026-12-03 |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | 2026-12-03 |
@@ -871,4 +879,3 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | 2026-12-02 |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | 2026-12-01 |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | 2026-11-30 |
-| 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | 2026-11-30 |

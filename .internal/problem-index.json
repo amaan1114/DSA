@@ -991,5 +991,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T12:51:34.482Z"
+  },
+  {
+    "folderId": "leetcode/0100-same-tree",
+    "frontendId": "100",
+    "title": "Same Tree",
+    "slug": "same-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T12:53:44.858Z"
   }
 ]

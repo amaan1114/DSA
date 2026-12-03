@@ -67,6 +67,7 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0226-invert-binary-tree",
-    "leetcode/0101-symmetric-tree"
+    "leetcode/0101-symmetric-tree",
+    "leetcode/0100-same-tree"
   ]
 }
