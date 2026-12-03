@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "378",
+  "frontendId": "378",
+  "title": "Kth Smallest Element in a Sorted Matrix",
+  "slug": "kth-smallest-element-in-a-sorted-matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Binary Search",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "36 ms",
+  "memory": "23 MB",
+  "submissionId": "2208503209",
+  "acceptedAt": "2026-12-03T08:49:11.450Z",
+  "updatedAt": "2026-12-03T08:49:12.625Z",
+  "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+  "version": 1
+}

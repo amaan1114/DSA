@@ -872,5 +872,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T08:01:00.055Z"
+  },
+  {
+    "folderId": "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
+    "frontendId": "378",
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "slug": "kth-smallest-element-in-a-sorted-matrix",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Matrix"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T08:49:11.450Z"
   }
 ]
