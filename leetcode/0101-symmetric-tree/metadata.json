@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "101",
+  "frontendId": "101",
+  "title": "Symmetric Tree",
+  "slug": "symmetric-tree",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "19.4 MB",
+  "submissionId": "2208627964",
+  "acceptedAt": "2026-12-03T12:51:34.482Z",
+  "updatedAt": "2026-12-03T12:51:37.385Z",
+  "url": "https://leetcode.com/problems/symmetric-tree/",
+  "version": 1
+}

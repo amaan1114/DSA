@@ -976,5 +976,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T10:52:44.502Z"
+  },
+  {
+    "folderId": "leetcode/0101-symmetric-tree",
+    "frontendId": "101",
+    "title": "Symmetric Tree",
+    "slug": "symmetric-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T12:51:34.482Z"
   }
 ]
