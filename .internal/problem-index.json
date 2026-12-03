@@ -888,5 +888,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T08:57:49.398Z"
+  },
+  {
+    "folderId": "leetcode/0094-binary-tree-inorder-traversal",
+    "frontendId": "94",
+    "title": "Binary Tree Inorder Traversal",
+    "slug": "binary-tree-inorder-traversal",
+    "difficulty": "Easy",
+    "topics": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T09:51:26.020Z"
   }
 ]
