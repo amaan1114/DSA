@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "145",
+  "frontendId": "145",
+  "title": "Binary Tree Postorder Traversal",
+  "slug": "binary-tree-postorder-traversal",
+  "difficulty": "Easy",
+  "topics": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "19.4 MB",
+  "submissionId": "2208540056",
+  "acceptedAt": "2026-12-03T09:53:52.086Z",
+  "updatedAt": "2026-12-03T09:53:53.044Z",
+  "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+  "version": 1
+}
