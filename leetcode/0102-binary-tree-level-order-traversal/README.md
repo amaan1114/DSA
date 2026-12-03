@@ -8,7 +8,7 @@
 | --- | --- |
 | Runtime | 0 ms |
 | Memory | 20.1 MB |
-| Submission Date | 2026-11-11T05:37:40.032Z |
+| Submission Date | 2026-12-03T09:58:15.226Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -75,23 +75,21 @@
 #         self.right = right
 class Solution:
     def levelOrder(self, root: TreeNode | None) -> list[list[int]]:
-        arr={}
-        ans=[]
-        def traverse(root,lvl):
-            if(root ==None):
+        dict1={}
+        def traverse(level,root):
+            if root==None:
                 return 
-            if(lvl in arr):
-                arr[lvl].append(root.val)
+            if(level in dict1):
+                dict1[level].append(root.val)
             else:
-                arr[lvl]=[root.val]
-            traverse(root.left,lvl+1)
-            traverse(root.right,lvl+1)
-        traverse(root,0)
-        for i in arr:
-            ans.append(arr[i])
-        return ans
-
-
+                dict1[level]=[root.val]
+            traverse(level+1,root.left)
+            traverse(level+1,root.right)
+        traverse(0,root)
+        ans=[]
+        for i in dict1:
+            ans.append(dict1[i])
+        return ans        
 
 ```
 
