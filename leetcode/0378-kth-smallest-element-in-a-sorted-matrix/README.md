@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 36 ms |
-| Memory | 23 MB |
-| Submission Date | 2026-12-03T08:49:11.450Z |
+| Runtime | 14 ms |
+| Memory | 23.9 MB |
+| Submission Date | 2026-12-03T08:57:49.398Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -68,11 +68,16 @@ class Solution:
         heap=[]
         for i in matrix:
             for j in i:
-                heapq.heappush(heap,j)
-        ans=[]
-        while len(heap)>0:
-            ans.append(heapq.heappop(heap))
-        return ans[k-1]
+                if(len(heap)<k):
+                    heapq.heappush(heap,-j)
+                    continue
+                if(-heap[0]<=j):
+                    continue
+                heapq.heappop(heap)
+                heapq.heappush(heap,-j)
+
+        return -heap[0]
+    
     
             
 ```

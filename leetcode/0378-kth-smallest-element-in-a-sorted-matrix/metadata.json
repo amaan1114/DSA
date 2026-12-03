@@ -14,11 +14,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "36 ms",
-  "memory": "23 MB",
-  "submissionId": "2208503209",
-  "acceptedAt": "2026-12-03T08:49:11.450Z",
-  "updatedAt": "2026-12-03T08:49:12.625Z",
+  "runtime": "14 ms",
+  "memory": "23.9 MB",
+  "submissionId": "2208508147",
+  "acceptedAt": "2026-12-03T08:57:49.398Z",
+  "updatedAt": "2026-12-03T08:57:50.215Z",
   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
-  "version": 1
+  "version": 2
 }
