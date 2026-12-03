@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "988",
+  "frontendId": "951",
+  "title": "Flip Equivalent Binary Trees",
+  "slug": "flip-equivalent-binary-trees",
+  "difficulty": "Medium",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.3 MB",
+  "submissionId": "2208634303",
+  "acceptedAt": "2026-12-03T13:03:14.259Z",
+  "updatedAt": "2026-12-03T13:03:15.528Z",
+  "url": "https://leetcode.com/problems/flip-equivalent-binary-trees/",
+  "version": 1
+}

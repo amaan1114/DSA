@@ -1006,5 +1006,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T12:53:44.858Z"
+  },
+  {
+    "folderId": "leetcode/0951-flip-equivalent-binary-trees",
+    "frontendId": "951",
+    "title": "Flip Equivalent Binary Trees",
+    "slug": "flip-equivalent-binary-trees",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T13:03:14.259Z"
   }
 ]

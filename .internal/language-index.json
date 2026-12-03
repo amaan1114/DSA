@@ -68,6 +68,7 @@
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
-    "leetcode/0100-same-tree"
+    "leetcode/0100-same-tree",
+    "leetcode/0951-flip-equivalent-binary-trees"
   ]
 }
