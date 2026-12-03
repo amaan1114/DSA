@@ -947,5 +947,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T10:06:38.601Z"
+  },
+  {
+    "folderId": "leetcode/0107-binary-tree-level-order-traversal-ii",
+    "frontendId": "107",
+    "title": "Binary Tree Level Order Traversal II",
+    "slug": "binary-tree-level-order-traversal-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T10:13:21.165Z"
   }
 ]
