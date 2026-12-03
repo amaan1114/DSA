@@ -961,5 +961,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T10:13:21.165Z"
+  },
+  {
+    "folderId": "leetcode/0226-invert-binary-tree",
+    "frontendId": "226",
+    "title": "Invert Binary Tree",
+    "slug": "invert-binary-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T10:52:44.502Z"
   }
 ]
