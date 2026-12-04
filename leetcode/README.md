@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**72** problems solved — 16 Easy · 54 Medium · 2 Hard
+**73** problems solved — 17 Easy · 54 Medium · 2 Hard
 
 ## Contents
 
@@ -70,6 +70,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue), Counting |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue) |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | Tree, Binary Search Tree, Binary Tree |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
@@ -89,7 +90,7 @@
 
 ## By Difficulty
 
-### Easy (16)
+### Easy (17)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -104,6 +105,7 @@
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
@@ -267,17 +269,18 @@
 </details>
 
 <details>
-<summary>Binary Search Tree (2)</summary>
+<summary>Binary Search Tree (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
 
 </details>
 
 <details>
-<summary>Binary Tree (17)</summary>
+<summary>Binary Tree (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -294,6 +297,7 @@
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -760,7 +764,7 @@
 </details>
 
 <details>
-<summary>Tree (17)</summary>
+<summary>Tree (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -777,6 +781,7 @@
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -820,7 +825,7 @@
 ## By Language
 
 <details>
-<summary>python3 (72)</summary>
+<summary>python3 (73)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -880,6 +885,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
@@ -903,6 +909,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | 2026-12-04 |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | 2026-12-04 |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | 2026-12-04 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-04 |
@@ -917,4 +924,3 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | 2026-12-03 |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | 2026-12-03 |
-| 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | 2026-12-03 |

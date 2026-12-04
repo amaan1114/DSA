@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "783",
+  "frontendId": "700",
+  "title": "Search in a Binary Search Tree",
+  "slug": "search-in-a-binary-search-tree",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "21 MB",
+  "submissionId": "2209631205",
+  "acceptedAt": "2026-12-04T23:06:42.174Z",
+  "updatedAt": "2026-12-04T23:06:43.326Z",
+  "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+  "version": 1
+}

@@ -1053,5 +1053,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-04T23:03:19.593Z"
+  },
+  {
+    "folderId": "leetcode/0700-search-in-a-binary-search-tree",
+    "frontendId": "700",
+    "title": "Search in a Binary Search Tree",
+    "slug": "search-in-a-binary-search-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-04T23:06:42.174Z"
   }
 ]

@@ -128,7 +128,8 @@
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
     "leetcode/0951-flip-equivalent-binary-trees",
-    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
+    "leetcode/0700-search-in-a-binary-search-tree"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -178,7 +179,8 @@
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
     "leetcode/0951-flip-equivalent-binary-trees",
-    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
+    "leetcode/0700-search-in-a-binary-search-tree"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -300,7 +302,8 @@
   ],
   "Binary Search Tree": [
     "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",
-    "leetcode/0098-validate-binary-search-tree"
+    "leetcode/0098-validate-binary-search-tree",
+    "leetcode/0700-search-in-a-binary-search-tree"
   ],
   "Design": [
     "leetcode/2013-detect-squares"
