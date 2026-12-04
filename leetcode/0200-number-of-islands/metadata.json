@@ -14,11 +14,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "253 ms",
-  "memory": "22 MB",
-  "submissionId": "2186228605",
-  "acceptedAt": "2026-10-31T13:57:11.904Z",
-  "updatedAt": "2026-10-31T13:57:12.841Z",
+  "runtime": "287 ms",
+  "memory": "22.7 MB",
+  "submissionId": "2209196760",
+  "acceptedAt": "2026-12-04T08:25:37.141Z",
+  "updatedAt": "2026-12-04T08:25:38.212Z",
   "url": "https://leetcode.com/problems/number-of-islands/",
-  "version": 1
+  "version": 2
 }
