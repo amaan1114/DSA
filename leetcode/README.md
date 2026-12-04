@@ -870,6 +870,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | 2026-12-04 |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | 2026-12-03 |
 | 0100 | [Same Tree](0100-same-tree/README.md) | Easy | 2026-12-03 |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |
@@ -884,4 +885,3 @@
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | 2026-12-02 |
 | 0022 | [Generate Parentheses](0022-generate-parentheses/README.md) | Medium | 2026-12-02 |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | 2026-12-02 |
-| 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | 2026-12-01 |

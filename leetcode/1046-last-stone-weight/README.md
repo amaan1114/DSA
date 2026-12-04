@@ -7,8 +7,8 @@
 | Field | Value |
 | --- | --- |
 | Runtime | 0 ms |
-| Memory | 19.5 MB |
-| Submission Date | 2026-11-12T06:16:48.293Z |
+| Memory | 19.3 MB |
+| Submission Date | 2026-12-04T06:44:43.651Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -70,23 +70,26 @@ we combine 1 and 1 to get 0 so the array converts to [1] then that&#39;s the val
 ## Solution
 
 ```py
-
 import heapq
-
 class Solution:
-    def lastStoneWeight(self, stones):
-        # Convert into max heap
-        stones = [-s for s in stones]
-        heapq.heapify(stones)
+    def lastStoneWeight(self, stones: list[int]) -> int:
+        heap=[]
+        if(len(stones)==1):
+            return stones[0]
+        for i in stones:
+            heapq.heappush(heap,-i)
+        while len(heap)>1:
+            f = -heapq.heappop(heap)
+            s = -heapq.heappop(heap)
+            difference = f-s
+            if(difference!=0):
+                heapq.heappush(heap,-difference)
 
-        while len(stones) > 1:
-            y = -heapq.heappop(stones)  # Heaviest
-            x = -heapq.heappop(stones)  # Second heaviest
-
-            if x != y:
-                heapq.heappush(stones, -(y - x))
-
-        return -stones[0] if stones else 0
+        if(len(heap)==0):
+            return 0
+        return -int(''.join(map(str, heap)))
+            
+                
 
 ```
 
