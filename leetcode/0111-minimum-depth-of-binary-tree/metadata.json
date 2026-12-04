@@ -13,11 +13,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "66 ms",
-  "memory": "45.1 MB",
-  "submissionId": "2209636199",
-  "acceptedAt": "2026-12-04T23:37:15.320Z",
-  "updatedAt": "2026-12-04T23:37:17.114Z",
+  "runtime": "59 ms",
+  "memory": "44.8 MB",
+  "submissionId": "2209636686",
+  "acceptedAt": "2026-12-04T23:40:14.618Z",
+  "updatedAt": "2026-12-04T23:40:15.352Z",
   "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
-  "version": 1
+  "version": 2
 }
