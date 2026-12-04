@@ -13,11 +13,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "8 ms",
-  "memory": "21.2 MB",
-  "submissionId": "2184666127",
-  "acceptedAt": "2026-10-29T11:30:19.881Z",
-  "updatedAt": "2026-10-29T11:30:22.974Z",
+  "runtime": "5 ms",
+  "memory": "20.9 MB",
+  "submissionId": "2209288895",
+  "acceptedAt": "2026-12-04T11:07:49.623Z",
+  "updatedAt": "2026-12-04T11:07:50.797Z",
   "url": "https://leetcode.com/problems/number-of-provinces/",
-  "version": 1
+  "version": 2
 }

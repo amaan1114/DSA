@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 8 ms |
-| Memory | 21.2 MB |
-| Submission Date | 2026-10-29T11:30:19.881Z |
+| Runtime | 5 ms |
+| Memory | 20.9 MB |
+| Submission Date | 2026-12-04T11:07:49.623Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -66,27 +66,27 @@
 ```py
 class Solution:
     def findCircleNum(self, isConnected: List[List[int]]) -> int:
-        n=len(isConnected)
-        adj=[[] for _ in range(n)]
-        for i in range(n):
-            for j in range(n):
-                if isConnected[i][j]==1 and i!=j:
-                    adj[i].append(j)
-                    adj[j].append(i)
-    
-        vis = [False]*n
+        adjlist=[[] for _ in range(len(isConnected))]
+        for i in range(len(isConnected)):
+            for j in range(len(isConnected[i])):
+                if(isConnected[i][j]==1 and i!=j):
+                    adjlist[i].append(j)
+        visited=[0]*len(adjlist)
         def dfs(node):
-            vis[node]=True
-            for neighbour in adj[node]:
-                if not vis[neighbour]:
-                    dfs(neighbour)
-        c=0
-        for node in range(n):
-            if not vis[node]:
-                dfs(node)
-                c+=1
-        return c
-    
+            visited[node]=1
+            for neigh in adjlist[node]:
+                if(visited[neigh]==0):
+                    dfs(neigh)
+        count=0
+        for i in range(len(visited)):
+            if visited[i]!=1:
+                count+=1
+                dfs(i)
+        return count
+        
+
+
+        
 
 ```
 
