@@ -126,7 +126,8 @@
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
-    "leetcode/0951-flip-equivalent-binary-trees"
+    "leetcode/0951-flip-equivalent-binary-trees",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -143,7 +144,8 @@
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
-    "leetcode/0951-flip-equivalent-binary-trees"
+    "leetcode/0951-flip-equivalent-binary-trees",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -174,7 +176,8 @@
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
-    "leetcode/0951-flip-equivalent-binary-trees"
+    "leetcode/0951-flip-equivalent-binary-trees",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -340,5 +343,11 @@
     "leetcode/0094-binary-tree-inorder-traversal",
     "leetcode/0144-binary-tree-preorder-traversal",
     "leetcode/0145-binary-tree-postorder-traversal"
+  ],
+  "Binary Lifting": [
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+  ],
+  "Lowest Common Ancestor": [
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ]
 }

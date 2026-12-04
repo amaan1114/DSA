@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "236",
+  "frontendId": "236",
+  "title": "Lowest Common Ancestor of a Binary Tree",
+  "slug": "lowest-common-ancestor-of-a-binary-tree",
+  "difficulty": "Medium",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "Binary Lifting",
+    "Lowest Common Ancestor"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "141 ms",
+  "memory": "51.6 MB",
+  "submissionId": "2209159550",
+  "acceptedAt": "2026-12-04T07:15:41.957Z",
+  "updatedAt": "2026-12-04T07:15:42.958Z",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+  "version": 1
+}

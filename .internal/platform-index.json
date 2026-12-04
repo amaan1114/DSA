@@ -69,6 +69,7 @@
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
-    "leetcode/0951-flip-equivalent-binary-trees"
+    "leetcode/0951-flip-equivalent-binary-trees",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ]
 }
