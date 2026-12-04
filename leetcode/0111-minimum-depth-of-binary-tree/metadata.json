@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "111",
+  "frontendId": "111",
+  "title": "Minimum Depth of Binary Tree",
+  "slug": "minimum-depth-of-binary-tree",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "66 ms",
+  "memory": "45.1 MB",
+  "submissionId": "2209636199",
+  "acceptedAt": "2026-12-04T23:37:15.320Z",
+  "updatedAt": "2026-12-04T23:37:17.114Z",
+  "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+  "version": 1
+}

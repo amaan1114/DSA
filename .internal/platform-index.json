@@ -72,6 +72,7 @@
     "leetcode/0951-flip-equivalent-binary-trees",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0767-reorganize-string",
-    "leetcode/0700-search-in-a-binary-search-tree"
+    "leetcode/0700-search-in-a-binary-search-tree",
+    "leetcode/0111-minimum-depth-of-binary-tree"
   ]
 }

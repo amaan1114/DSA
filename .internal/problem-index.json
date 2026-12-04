@@ -1067,5 +1067,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-04T23:06:42.174Z"
+  },
+  {
+    "folderId": "leetcode/0111-minimum-depth-of-binary-tree",
+    "frontendId": "111",
+    "title": "Minimum Depth of Binary Tree",
+    "slug": "minimum-depth-of-binary-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-04T23:37:15.320Z"
   }
 ]
