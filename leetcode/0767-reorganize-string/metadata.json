@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "778",
+  "frontendId": "767",
+  "title": "Reorganize String",
+  "slug": "reorganize-string",
+  "difficulty": "Medium",
+  "topics": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Counting"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "2 ms",
+  "memory": "19.5 MB",
+  "submissionId": "2209630613",
+  "acceptedAt": "2026-12-04T23:03:19.593Z",
+  "updatedAt": "2026-12-04T23:03:20.890Z",
+  "url": "https://leetcode.com/problems/reorganize-string/",
+  "version": 1
+}

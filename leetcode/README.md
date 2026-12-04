@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**71** problems solved — 16 Easy · 53 Medium · 2 Hard
+**72** problems solved — 16 Easy · 54 Medium · 2 Hard
 
 ## Contents
 
@@ -72,6 +72,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | Tree, Depth-First Search, Binary Tree |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
@@ -109,7 +110,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (53)
+### Medium (54)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -157,6 +158,7 @@
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue) |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Hash Table, Two Pointers, String, Greedy |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Tree, Depth-First Search, Binary Tree |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
@@ -366,13 +368,14 @@
 </details>
 
 <details>
-<summary>Counting (4)</summary>
+<summary>Counting (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
@@ -492,7 +495,7 @@
 </details>
 
 <details>
-<summary>Greedy (9)</summary>
+<summary>Greedy (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -503,6 +506,7 @@
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 
@@ -518,7 +522,7 @@
 </details>
 
 <details>
-<summary>Hash Table (9)</summary>
+<summary>Hash Table (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -530,12 +534,13 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (9)</summary>
+<summary>Heap (Priority Queue) (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -545,6 +550,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
@@ -681,7 +687,7 @@
 </details>
 
 <details>
-<summary>Sorting (14)</summary>
+<summary>Sorting (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -694,6 +700,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
@@ -714,7 +721,7 @@
 </details>
 
 <details>
-<summary>String (12)</summary>
+<summary>String (13)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -730,6 +737,7 @@
 | 0567 | [Permutation in String](0567-permutation-in-string/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 
 </details>
 
@@ -812,7 +820,7 @@
 ## By Language
 
 <details>
-<summary>python3 (71)</summary>
+<summary>python3 (72)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -874,6 +882,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -894,6 +903,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | 2026-12-04 |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | 2026-12-04 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-04 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-04 |
@@ -908,4 +918,3 @@
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | 2026-12-03 |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Easy | 2026-12-03 |
-| 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | 2026-12-03 |
