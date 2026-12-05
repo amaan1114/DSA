@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 4 ms |
+| Runtime | 2 ms |
 | Memory | 19.2 MB |
-| Submission Date | 2026-10-20T05:43:28.344Z |
+| Submission Date | 2026-12-05T00:16:48.086Z |
 | Platform | leetcode |
 
 ## Problem Statement

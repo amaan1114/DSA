@@ -1,4 +1,4 @@
-# Runtime: 4 ms
+# Runtime: 2 ms
 # Memory: 19.2 MB
 
 class Solution:
