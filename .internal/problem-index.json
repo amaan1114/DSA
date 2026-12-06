@@ -1082,5 +1082,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-04T23:40:14.618Z"
+  },
+  {
+    "folderId": "leetcode/0871-minimum-number-of-refueling-stops",
+    "frontendId": "871",
+    "title": "Minimum Number of Refueling Stops",
+    "slug": "minimum-number-of-refueling-stops",
+    "difficulty": "Hard",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Greedy",
+      "Heap (Priority Queue)"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T11:51:37.010Z"
   }
 ]

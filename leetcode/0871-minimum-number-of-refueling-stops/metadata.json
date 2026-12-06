@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "902",
+  "frontendId": "871",
+  "title": "Minimum Number of Refueling Stops",
+  "slug": "minimum-number-of-refueling-stops",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy",
+    "Heap (Priority Queue)"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "19.7 MB",
+  "submissionId": "2210738982",
+  "acceptedAt": "2026-12-06T11:51:37.010Z",
+  "updatedAt": "2026-12-06T11:51:38.175Z",
+  "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+  "version": 1
+}
