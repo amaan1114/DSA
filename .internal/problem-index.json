@@ -1156,5 +1156,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T15:40:18.736Z"
+  },
+  {
+    "folderId": "leetcode/0257-binary-tree-paths",
+    "frontendId": "257",
+    "title": "Binary Tree Paths",
+    "slug": "binary-tree-paths",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Backtracking",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T15:55:31.657Z"
   }
 ]

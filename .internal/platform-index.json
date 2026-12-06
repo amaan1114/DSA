@@ -78,6 +78,7 @@
     "leetcode/0509-fibonacci-number",
     "leetcode/0070-climbing-stairs",
     "leetcode/0198-house-robber",
-    "leetcode/0703-kth-largest-element-in-a-stream"
+    "leetcode/0703-kth-largest-element-in-a-stream",
+    "leetcode/0257-binary-tree-paths"
   ]
 }

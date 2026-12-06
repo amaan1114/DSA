@@ -79,7 +79,8 @@
     "leetcode/0125-valid-palindrome",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0131-palindrome-partitioning",
-    "leetcode/0767-reorganize-string"
+    "leetcode/0767-reorganize-string",
+    "leetcode/0257-binary-tree-paths"
   ],
   "Dynamic Programming": [
     "leetcode/0005-longest-palindromic-substring",
@@ -139,7 +140,8 @@
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0700-search-in-a-binary-search-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
-    "leetcode/0703-kth-largest-element-in-a-stream"
+    "leetcode/0703-kth-largest-element-in-a-stream",
+    "leetcode/0257-binary-tree-paths"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -158,7 +160,8 @@
     "leetcode/0100-same-tree",
     "leetcode/0951-flip-equivalent-binary-trees",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
-    "leetcode/0111-minimum-depth-of-binary-tree"
+    "leetcode/0111-minimum-depth-of-binary-tree",
+    "leetcode/0257-binary-tree-paths"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -194,7 +197,8 @@
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0700-search-in-a-binary-search-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
-    "leetcode/0703-kth-largest-element-in-a-stream"
+    "leetcode/0703-kth-largest-element-in-a-stream",
+    "leetcode/0257-binary-tree-paths"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -230,7 +234,8 @@
     "leetcode/0078-subsets",
     "leetcode/0079-word-search",
     "leetcode/0090-subsets-ii",
-    "leetcode/0131-palindrome-partitioning"
+    "leetcode/0131-palindrome-partitioning",
+    "leetcode/0257-binary-tree-paths"
   ],
   "Bracket Sequences": [
     "leetcode/0022-generate-parentheses"

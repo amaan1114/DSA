@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "257",
+  "frontendId": "257",
+  "title": "Binary Tree Paths",
+  "slug": "binary-tree-paths",
+  "difficulty": "Easy",
+  "topics": [
+    "String",
+    "Backtracking",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.2 MB",
+  "submissionId": "2210883300",
+  "acceptedAt": "2026-12-06T15:55:31.657Z",
+  "updatedAt": "2026-12-06T15:55:33.218Z",
+  "url": "https://leetcode.com/problems/binary-tree-paths/",
+  "version": 1
+}
