@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "198",
+  "frontendId": "198",
+  "title": "House Robber",
+  "slug": "house-robber",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1154 ms",
+  "memory": "244.4 MB",
+  "submissionId": "2210779793",
+  "acceptedAt": "2026-12-06T13:09:31.564Z",
+  "updatedAt": "2026-12-06T13:09:32.931Z",
+  "url": "https://leetcode.com/problems/house-robber/",
+  "version": 1
+}

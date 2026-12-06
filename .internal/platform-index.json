@@ -76,6 +76,7 @@
     "leetcode/0111-minimum-depth-of-binary-tree",
     "leetcode/0871-minimum-number-of-refueling-stops",
     "leetcode/0509-fibonacci-number",
-    "leetcode/0070-climbing-stairs"
+    "leetcode/0070-climbing-stairs",
+    "leetcode/0198-house-robber"
   ]
 }

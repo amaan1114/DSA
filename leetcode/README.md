@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**77** problems solved — 20 Easy · 54 Medium · 3 Hard
+**78** problems solved — 20 Easy · 55 Medium · 3 Hard
 
 ## Contents
 
@@ -56,6 +56,7 @@
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | String, Dynamic Programming, Backtracking |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
@@ -119,7 +120,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (54)
+### Medium (55)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -153,6 +154,7 @@
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
+| 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
@@ -189,7 +191,7 @@
 ## By Topic
 
 <details>
-<summary>Array (42)</summary>
+<summary>Array (43)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -214,6 +216,7 @@
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
@@ -469,7 +472,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (19)</summary>
+<summary>Dynamic Programming (20)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -487,6 +490,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
@@ -848,7 +852,7 @@
 ## By Language
 
 <details>
-<summary>python3 (77)</summary>
+<summary>python3 (78)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -894,6 +898,7 @@
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
@@ -936,6 +941,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-12-06 |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-12-06 |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | 2026-12-06 |
@@ -950,4 +956,3 @@
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | 2026-12-03 |
 | 0100 | [Same Tree](0100-same-tree/README.md) | Easy | 2026-12-03 |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |
-| 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | 2026-12-03 |

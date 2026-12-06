@@ -41,7 +41,8 @@
     "leetcode/0658-find-k-closest-elements",
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
-    "leetcode/0871-minimum-number-of-refueling-stops"
+    "leetcode/0871-minimum-number-of-refueling-stops",
+    "leetcode/0198-house-robber"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -99,7 +100,8 @@
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0871-minimum-number-of-refueling-stops",
     "leetcode/0509-fibonacci-number",
-    "leetcode/0070-climbing-stairs"
+    "leetcode/0070-climbing-stairs",
+    "leetcode/0198-house-robber"
   ],
   "Manacher": [
     "leetcode/0005-longest-palindromic-substring"
