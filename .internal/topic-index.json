@@ -138,7 +138,8 @@
     "leetcode/0951-flip-equivalent-binary-trees",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0700-search-in-a-binary-search-tree",
-    "leetcode/0111-minimum-depth-of-binary-tree"
+    "leetcode/0111-minimum-depth-of-binary-tree",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -192,7 +193,8 @@
     "leetcode/0951-flip-equivalent-binary-trees",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0700-search-in-a-binary-search-tree",
-    "leetcode/0111-minimum-depth-of-binary-tree"
+    "leetcode/0111-minimum-depth-of-binary-tree",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -319,10 +321,12 @@
   "Binary Search Tree": [
     "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",
     "leetcode/0098-validate-binary-search-tree",
-    "leetcode/0700-search-in-a-binary-search-tree"
+    "leetcode/0700-search-in-a-binary-search-tree",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Design": [
-    "leetcode/2013-detect-squares"
+    "leetcode/2013-detect-squares",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Counting": [
     "leetcode/2013-detect-squares",
@@ -332,7 +336,8 @@
     "leetcode/0767-reorganize-string"
   ],
   "Data Stream": [
-    "leetcode/2013-detect-squares"
+    "leetcode/2013-detect-squares",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Heap (Priority Queue)": [
     "leetcode/1046-last-stone-weight",
@@ -345,7 +350,8 @@
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
     "leetcode/0767-reorganize-string",
-    "leetcode/0871-minimum-number-of-refueling-stops"
+    "leetcode/0871-minimum-number-of-refueling-stops",
+    "leetcode/0703-kth-largest-element-in-a-stream"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",

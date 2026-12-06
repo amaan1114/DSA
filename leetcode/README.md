@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**78** problems solved — 20 Easy · 55 Medium · 3 Hard
+**79** problems solved — 21 Easy · 55 Medium · 3 Hard
 
 ## Contents
 
@@ -75,6 +75,7 @@
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium | Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue) |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium | Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | Tree, Binary Search Tree, Binary Tree |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
@@ -95,7 +96,7 @@
 
 ## By Difficulty
 
-### Easy (20)
+### Easy (21)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -114,6 +115,7 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
@@ -281,18 +283,19 @@
 </details>
 
 <details>
-<summary>Binary Search Tree (3)</summary>
+<summary>Binary Search Tree (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
 
 </details>
 
 <details>
-<summary>Binary Tree (19)</summary>
+<summary>Binary Tree (20)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -311,6 +314,7 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -408,10 +412,11 @@
 </details>
 
 <details>
-<summary>Data Stream (1)</summary>
+<summary>Data Stream (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
@@ -442,10 +447,11 @@
 </details>
 
 <details>
-<summary>Design (1)</summary>
+<summary>Design (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
@@ -564,7 +570,7 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (11)</summary>
+<summary>Heap (Priority Queue) (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -574,6 +580,7 @@
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
@@ -790,7 +797,7 @@
 </details>
 
 <details>
-<summary>Tree (19)</summary>
+<summary>Tree (20)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -809,6 +816,7 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -852,7 +860,7 @@
 ## By Language
 
 <details>
-<summary>python3 (78)</summary>
+<summary>python3 (79)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -917,6 +925,7 @@
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
@@ -941,6 +950,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | 2026-12-06 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-12-06 |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-12-06 |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |
@@ -955,4 +965,3 @@
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | 2026-12-04 |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | 2026-12-03 |
 | 0100 | [Same Tree](0100-same-tree/README.md) | Easy | 2026-12-03 |
-| 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |

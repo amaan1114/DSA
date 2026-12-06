@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "789",
+  "frontendId": "703",
+  "title": "Kth Largest Element in a Stream",
+  "slug": "kth-largest-element-in-a-stream",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Design",
+    "Binary Search Tree",
+    "Heap (Priority Queue)",
+    "Binary Tree",
+    "Data Stream"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "45 ms",
+  "memory": "25.5 MB",
+  "submissionId": "2210873227",
+  "acceptedAt": "2026-12-06T15:40:18.736Z",
+  "updatedAt": "2026-12-06T15:40:20.245Z",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+  "version": 1
+}

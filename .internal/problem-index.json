@@ -1139,5 +1139,22 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T13:10:08.095Z"
+  },
+  {
+    "folderId": "leetcode/0703-kth-largest-element-in-a-stream",
+    "frontendId": "703",
+    "title": "Kth Largest Element in a Stream",
+    "slug": "kth-largest-element-in-a-stream",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Design",
+      "Binary Search Tree",
+      "Heap (Priority Queue)",
+      "Binary Tree",
+      "Data Stream"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T15:40:18.736Z"
   }
 ]
