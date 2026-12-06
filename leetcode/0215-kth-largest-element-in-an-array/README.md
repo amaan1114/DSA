@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 55 ms |
-| Memory | 31.1 MB |
-| Submission Date | 2026-11-30T05:56:31.526Z |
+| Runtime | 80 ms |
+| Memory | 31.2 MB |
+| Submission Date | 2026-12-06T19:11:06.149Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -51,10 +51,24 @@
 ## Solution
 
 ```py
+import heapq
 class Solution:
     def findKthLargest(self, nums: list[int], k: int) -> int:
-        nums.sort()
-        return nums[-k]
+        heap = []
+        for i in nums:
+            if(len(heap)<k):
+                heapq.heappush(heap,i)
+                continue
+            if(i<heap[0]):
+                continue
+            heapq.heappop(heap)
+            heapq.heappush(heap,i)
+        return heap[0]
+
+                    
+
+
+
     
 ```
 
