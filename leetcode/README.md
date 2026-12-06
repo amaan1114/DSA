@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**82** problems solved — 23 Easy · 56 Medium · 3 Hard
+**83** problems solved — 24 Easy · 56 Medium · 3 Hard
 
 ## Contents
 
@@ -82,6 +82,7 @@
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | Array, Dynamic Programming, Greedy, Heap (Priority Queue) |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | Tree, Depth-First Search, Binary Tree |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
@@ -99,7 +100,7 @@
 
 ## By Difficulty
 
-### Easy (23)
+### Easy (24)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -121,6 +122,7 @@
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Array, Hash Table, Graph Theory |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
@@ -291,7 +293,7 @@
 </details>
 
 <details>
-<summary>Binary Search Tree (5)</summary>
+<summary>Binary Search Tree (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -299,12 +301,13 @@
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
 
 </details>
 
 <details>
-<summary>Binary Tree (22)</summary>
+<summary>Binary Tree (23)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -326,6 +329,7 @@
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -433,7 +437,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (18)</summary>
+<summary>Depth-First Search (19)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -452,6 +456,7 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -812,7 +817,7 @@
 </details>
 
 <details>
-<summary>Tree (22)</summary>
+<summary>Tree (23)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -834,6 +839,7 @@
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -877,7 +883,7 @@
 ## By Language
 
 <details>
-<summary>python3 (82)</summary>
+<summary>python3 (83)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -949,6 +955,7 @@
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -970,6 +977,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium | 2026-12-06 |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | 2026-12-06 |
@@ -984,4 +992,3 @@
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | 2026-12-04 |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | 2026-12-04 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-04 |
-| 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-04 |

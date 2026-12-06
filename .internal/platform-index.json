@@ -81,6 +81,7 @@
     "leetcode/0703-kth-largest-element-in-a-stream",
     "leetcode/0257-binary-tree-paths",
     "leetcode/0701-insert-into-a-binary-search-tree",
-    "leetcode/0997-find-the-town-judge"
+    "leetcode/0997-find-the-town-judge",
+    "leetcode/0938-range-sum-of-bst"
   ]
 }
