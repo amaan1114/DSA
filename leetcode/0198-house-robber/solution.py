@@ -1,5 +1,5 @@
-# Runtime: 1154 ms
-# Memory: 244.4 MB
+# Runtime: 1162 ms
+# Memory: 244.2 MB
 
 class Solution:
     def rob(self, nums: list[int]) -> int:

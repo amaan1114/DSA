@@ -11,11 +11,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "1154 ms",
-  "memory": "244.4 MB",
-  "submissionId": "2210779793",
-  "acceptedAt": "2026-12-06T13:09:31.564Z",
-  "updatedAt": "2026-12-06T13:09:32.931Z",
+  "runtime": "1162 ms",
+  "memory": "244.2 MB",
+  "submissionId": "2210780130",
+  "acceptedAt": "2026-12-06T13:10:08.095Z",
+  "updatedAt": "2026-12-06T15:18:27.869Z",
   "url": "https://leetcode.com/problems/house-robber/",
-  "version": 1
+  "version": 2
 }
