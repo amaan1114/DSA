@@ -98,7 +98,8 @@
     "leetcode/0123-best-time-to-buy-and-sell-stock-iii",
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0871-minimum-number-of-refueling-stops",
-    "leetcode/0509-fibonacci-number"
+    "leetcode/0509-fibonacci-number",
+    "leetcode/0070-climbing-stairs"
   ],
   "Manacher": [
     "leetcode/0005-longest-palindromic-substring"
@@ -113,7 +114,8 @@
     "leetcode/0062-unique-paths",
     "leetcode/3736-minimum-moves-to-equal-array-elements-iii",
     "leetcode/0973-k-closest-points-to-origin",
-    "leetcode/0509-fibonacci-number"
+    "leetcode/0509-fibonacci-number",
+    "leetcode/0070-climbing-stairs"
   ],
   "Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -267,7 +269,8 @@
   ],
   "Memoization": [
     "leetcode/1137-n-th-tribonacci-number",
-    "leetcode/0509-fibonacci-number"
+    "leetcode/0509-fibonacci-number",
+    "leetcode/0070-climbing-stairs"
   ],
   "Simulation": [
     "leetcode/0054-spiral-matrix"

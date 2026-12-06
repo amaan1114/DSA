@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "70",
+  "frontendId": "70",
+  "title": "Climbing Stairs",
+  "slug": "climbing-stairs",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.3 MB",
+  "submissionId": "2210777397",
+  "acceptedAt": "2026-12-06T13:05:19.362Z",
+  "updatedAt": "2026-12-06T13:05:20.990Z",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "version": 1
+}

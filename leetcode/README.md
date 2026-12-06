@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**76** problems solved — 19 Easy · 54 Medium · 3 Hard
+**77** problems solved — 20 Easy · 54 Medium · 3 Hard
 
 ## Contents
 
@@ -32,6 +32,7 @@
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy | Array, Math |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 0072 | [Edit Distance](0072-edit-distance/README.md) | Medium | String, Dynamic Programming |
 | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium | Array, Hash Table, Matrix |
 | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/README.md) | Medium | Array, Binary Search, Matrix |
@@ -93,11 +94,12 @@
 
 ## By Difficulty
 
-### Easy (19)
+### Easy (20)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0066 | [Plus One](0066-plus-one/README.md) | Array, Math |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Math, Dynamic Programming, Memoization |
 | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0100 | [Same Tree](0100-same-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
@@ -467,7 +469,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (18)</summary>
+<summary>Dynamic Programming (19)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -477,6 +479,7 @@
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0072 | [Edit Distance](0072-edit-distance/README.md) | Medium |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0097 | [Interleaving String](0097-interleaving-string/README.md) | Medium |
@@ -621,7 +624,7 @@
 </details>
 
 <details>
-<summary>Math (10)</summary>
+<summary>Math (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -630,6 +633,7 @@
 | 0050 | [Pow(x, n)](0050-powx-n/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
@@ -658,10 +662,11 @@
 </details>
 
 <details>
-<summary>Memoization (2)</summary>
+<summary>Memoization (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
@@ -843,7 +848,7 @@
 ## By Language
 
 <details>
-<summary>python3 (76)</summary>
+<summary>python3 (77)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -865,6 +870,7 @@
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy |
 | 0072 | [Edit Distance](0072-edit-distance/README.md) | Medium |
 | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium |
 | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/README.md) | Medium |
@@ -930,6 +936,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-12-06 |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | 2026-12-06 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-05 |
@@ -944,4 +951,3 @@
 | 0100 | [Same Tree](0100-same-tree/README.md) | Easy | 2026-12-03 |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | 2026-12-03 |
-| 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | 2026-12-03 |

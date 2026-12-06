@@ -1112,5 +1112,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T13:02:23.404Z"
+  },
+  {
+    "folderId": "leetcode/0070-climbing-stairs",
+    "frontendId": "70",
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T13:05:19.362Z"
   }
 ]
