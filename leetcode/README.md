@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**81** problems solved — 22 Easy · 56 Medium · 3 Hard
+**82** problems solved — 23 Easy · 56 Medium · 3 Hard
 
 ## Contents
 
@@ -85,6 +85,7 @@
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | Tree, Depth-First Search, Binary Tree |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | Array, Hash Table, Graph Theory |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium | Array, Greedy, Sorting, Hungarian Algorithm, Successive Shortest Path Algorithm |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
@@ -98,7 +99,7 @@
 
 ## By Difficulty
 
-### Easy (22)
+### Easy (23)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -120,6 +121,7 @@
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Array, Hash Table, Graph Theory |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
@@ -197,7 +199,7 @@
 ## By Topic
 
 <details>
-<summary>Array (43)</summary>
+<summary>Array (44)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -237,6 +239,7 @@
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
@@ -524,11 +527,12 @@
 </details>
 
 <details>
-<summary>Graph Theory (1)</summary>
+<summary>Graph Theory (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
 
 </details>
 
@@ -561,7 +565,7 @@
 </details>
 
 <details>
-<summary>Hash Table (10)</summary>
+<summary>Hash Table (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -574,6 +578,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
@@ -872,7 +877,7 @@
 ## By Language
 
 <details>
-<summary>python3 (81)</summary>
+<summary>python3 (82)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -947,6 +952,7 @@
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling/README.md) | Medium |
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
@@ -964,6 +970,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium | 2026-12-06 |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | 2026-12-06 |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | 2026-12-06 |
@@ -978,4 +985,3 @@
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | 2026-12-04 |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-12-04 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-04 |
-| 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Easy | 2026-12-04 |

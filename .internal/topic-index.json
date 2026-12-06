@@ -42,7 +42,8 @@
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
     "leetcode/0871-minimum-number-of-refueling-stops",
-    "leetcode/0198-house-robber"
+    "leetcode/0198-house-robber",
+    "leetcode/0997-find-the-town-judge"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -252,7 +253,8 @@
     "leetcode/0621-task-scheduler",
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
-    "leetcode/0767-reorganize-string"
+    "leetcode/0767-reorganize-string",
+    "leetcode/0997-find-the-town-judge"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",
@@ -310,7 +312,8 @@
     "leetcode/0200-number-of-islands"
   ],
   "Graph Theory": [
-    "leetcode/0547-number-of-provinces"
+    "leetcode/0547-number-of-provinces",
+    "leetcode/0997-find-the-town-judge"
   ],
   "Knapsack Problem": [
     "leetcode/0518-coin-change-ii"

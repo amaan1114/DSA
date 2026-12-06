@@ -1186,5 +1186,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T16:24:31.156Z"
+  },
+  {
+    "folderId": "leetcode/0997-find-the-town-judge",
+    "frontendId": "997",
+    "title": "Find the Town Judge",
+    "slug": "find-the-town-judge",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Graph Theory"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T16:40:44.737Z"
   }
 ]

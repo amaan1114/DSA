@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "1039",
+  "frontendId": "997",
+  "title": "Find the Town Judge",
+  "slug": "find-the-town-judge",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Graph Theory"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "200 ms",
+  "memory": "30.5 MB",
+  "submissionId": "2210914221",
+  "acceptedAt": "2026-12-06T16:40:44.737Z",
+  "updatedAt": "2026-12-06T16:40:45.958Z",
+  "url": "https://leetcode.com/problems/find-the-town-judge/",
+  "version": 1
+}
