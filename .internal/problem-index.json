@@ -1172,5 +1172,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T15:55:31.657Z"
+  },
+  {
+    "folderId": "leetcode/0701-insert-into-a-binary-search-tree",
+    "frontendId": "701",
+    "title": "Insert into a Binary Search Tree",
+    "slug": "insert-into-a-binary-search-tree",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T16:24:31.156Z"
   }
 ]

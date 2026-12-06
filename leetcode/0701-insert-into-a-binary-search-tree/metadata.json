@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "784",
+  "frontendId": "701",
+  "title": "Insert into a Binary Search Tree",
+  "slug": "insert-into-a-binary-search-tree",
+  "difficulty": "Medium",
+  "topics": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "2 ms",
+  "memory": "21.2 MB",
+  "submissionId": "2210902979",
+  "acceptedAt": "2026-12-06T16:24:31.156Z",
+  "updatedAt": "2026-12-06T16:24:32.750Z",
+  "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+  "version": 1
+}
