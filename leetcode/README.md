@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**75** problems solved — 18 Easy · 54 Medium · 3 Hard
+**76** problems solved — 19 Easy · 54 Medium · 3 Hard
 
 ## Contents
 
@@ -63,6 +63,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Array, Math, Sorting |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | Math, Dynamic Programming, Recursion, Memoization |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
@@ -92,7 +93,7 @@
 
 ## By Difficulty
 
-### Easy (18)
+### Easy (19)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -106,6 +107,7 @@
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Math, Dynamic Programming, Recursion, Memoization |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
@@ -465,7 +467,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (17)</summary>
+<summary>Dynamic Programming (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -482,6 +484,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard |
@@ -618,7 +621,7 @@
 </details>
 
 <details>
-<summary>Math (9)</summary>
+<summary>Math (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -628,6 +631,7 @@
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0066 | [Plus One](0066-plus-one/README.md) | Easy |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Medium |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Easy |
@@ -654,10 +658,11 @@
 </details>
 
 <details>
-<summary>Memoization (1)</summary>
+<summary>Memoization (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
@@ -674,11 +679,12 @@
 </details>
 
 <details>
-<summary>Recursion (1)</summary>
+<summary>Recursion (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0050 | [Pow(x, n)](0050-powx-n/README.md) | Medium |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 
 </details>
 
@@ -837,7 +843,7 @@
 ## By Language
 
 <details>
-<summary>python3 (75)</summary>
+<summary>python3 (76)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -890,6 +896,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
@@ -923,6 +930,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | 2026-12-06 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-05 |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | 2026-12-04 |
@@ -937,4 +945,3 @@
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy | 2026-12-03 |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | 2026-12-03 |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | 2026-12-03 |
-| 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | 2026-12-03 |

@@ -1097,5 +1097,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T11:51:37.010Z"
+  },
+  {
+    "folderId": "leetcode/0509-fibonacci-number",
+    "frontendId": "509",
+    "title": "Fibonacci Number",
+    "slug": "fibonacci-number",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Dynamic Programming",
+      "Recursion",
+      "Memoization"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T13:02:23.404Z"
   }
 ]

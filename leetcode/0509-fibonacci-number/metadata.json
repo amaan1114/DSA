@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "1013",
+  "frontendId": "509",
+  "title": "Fibonacci Number",
+  "slug": "fibonacci-number",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Recursion",
+    "Memoization"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "47 ms",
+  "memory": "19.3 MB",
+  "submissionId": "2210775686",
+  "acceptedAt": "2026-12-06T13:02:23.404Z",
+  "updatedAt": "2026-12-06T13:02:24.396Z",
+  "url": "https://leetcode.com/problems/fibonacci-number/",
+  "version": 1
+}

@@ -74,6 +74,7 @@
     "leetcode/0767-reorganize-string",
     "leetcode/0700-search-in-a-binary-search-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
-    "leetcode/0871-minimum-number-of-refueling-stops"
+    "leetcode/0871-minimum-number-of-refueling-stops",
+    "leetcode/0509-fibonacci-number"
   ]
 }
