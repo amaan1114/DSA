@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "800",
+  "frontendId": "784",
+  "title": "Letter Case Permutation",
+  "slug": "letter-case-permutation",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "7 ms",
+  "memory": "20.5 MB",
+  "submissionId": "2211266418",
+  "acceptedAt": "2026-12-07T06:41:42.301Z",
+  "updatedAt": "2026-12-07T06:41:43.450Z",
+  "url": "https://leetcode.com/problems/letter-case-permutation/",
+  "version": 1
+}

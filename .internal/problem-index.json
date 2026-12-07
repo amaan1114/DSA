@@ -1230,5 +1230,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T06:03:45.016Z"
+  },
+  {
+    "folderId": "leetcode/0784-letter-case-permutation",
+    "frontendId": "784",
+    "title": "Letter Case Permutation",
+    "slug": "letter-case-permutation",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Backtracking",
+      "Bit Manipulation"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T06:41:42.301Z"
   }
 ]

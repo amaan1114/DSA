@@ -1,8 +1,8 @@
 {
-  "totalSolved": 84,
+  "totalSolved": 85,
   "byDifficulty": {
     "Easy": 24,
-    "Medium": 56,
+    "Medium": 57,
     "Hard": 4
   },
   "currentStreak": 8,
@@ -44,6 +44,6 @@
     "2026-12-04": 8,
     "2026-12-05": 1,
     "2026-12-06": 11,
-    "2026-12-07": 2
+    "2026-12-07": 3
   }
 }

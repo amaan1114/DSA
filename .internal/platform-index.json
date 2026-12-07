@@ -83,6 +83,7 @@
     "leetcode/0701-insert-into-a-binary-search-tree",
     "leetcode/0997-find-the-town-judge",
     "leetcode/0938-range-sum-of-bst",
-    "leetcode/0502-ipo"
+    "leetcode/0502-ipo",
+    "leetcode/0784-letter-case-permutation"
   ]
 }

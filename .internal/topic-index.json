@@ -82,7 +82,8 @@
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0767-reorganize-string",
-    "leetcode/0257-binary-tree-paths"
+    "leetcode/0257-binary-tree-paths",
+    "leetcode/0784-letter-case-permutation"
   ],
   "Dynamic Programming": [
     "leetcode/0005-longest-palindromic-substring",
@@ -243,7 +244,8 @@
     "leetcode/0079-word-search",
     "leetcode/0090-subsets-ii",
     "leetcode/0131-palindrome-partitioning",
-    "leetcode/0257-binary-tree-paths"
+    "leetcode/0257-binary-tree-paths",
+    "leetcode/0784-letter-case-permutation"
   ],
   "Bracket Sequences": [
     "leetcode/0022-generate-parentheses"
@@ -332,7 +334,8 @@
   ],
   "Bit Manipulation": [
     "leetcode/0078-subsets",
-    "leetcode/0090-subsets-ii"
+    "leetcode/0090-subsets-ii",
+    "leetcode/0784-letter-case-permutation"
   ],
   "Binary Search Tree": [
     "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",

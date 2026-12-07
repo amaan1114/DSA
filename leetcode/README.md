@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**84** problems solved — 24 Easy · 56 Medium · 4 Hard
+**85** problems solved — 24 Easy · 57 Medium · 4 Hard
 
 ## Contents
 
@@ -82,6 +82,7 @@
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | Array, Dynamic Programming |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium | Hash Table, Two Pointers, String, Greedy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium | String, Backtracking, Bit Manipulation |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | Array, Dynamic Programming, Greedy, Heap (Priority Queue) |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium | Tree, Depth-First Search, Binary Tree |
@@ -130,7 +131,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (56)
+### Medium (57)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -181,6 +182,7 @@
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Tree, Binary Search Tree, Binary Tree |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Hash Table, Two Pointers, String, Greedy |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Hash Table, String, Greedy, Sorting, Heap (Priority Queue), Counting |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | String, Backtracking, Bit Manipulation |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Tree, Depth-First Search, Binary Tree |
 | 0973 | [K Closest Points to Origin](0973-k-closest-points-to-origin/README.md) | Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
@@ -256,7 +258,7 @@
 </details>
 
 <details>
-<summary>Backtracking (9)</summary>
+<summary>Backtracking (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -269,6 +271,7 @@
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
 
 </details>
 
@@ -341,12 +344,13 @@
 </details>
 
 <details>
-<summary>Bit Manipulation (2)</summary>
+<summary>Bit Manipulation (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
 
 </details>
 
@@ -783,7 +787,7 @@
 </details>
 
 <details>
-<summary>String (14)</summary>
+<summary>String (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -801,6 +805,7 @@
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
 
 </details>
 
@@ -889,7 +894,7 @@
 ## By Language
 
 <details>
-<summary>python3 (84)</summary>
+<summary>python3 (85)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -961,6 +966,7 @@
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy |
 | 0951 | [Flip Equivalent Binary Trees](0951-flip-equivalent-binary-trees/README.md) | Medium |
@@ -984,6 +990,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium | 2026-12-07 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-07 |
 | 0502 | [IPO](0502-ipo/README.md) | Hard | 2026-12-07 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-12-06 |
@@ -998,4 +1005,3 @@
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | 2026-12-06 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-05 |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | 2026-12-04 |
-| 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | 2026-12-04 |
