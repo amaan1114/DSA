@@ -984,6 +984,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-07 |
 | 0502 | [IPO](0502-ipo/README.md) | Hard | 2026-12-07 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-12-06 |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
@@ -998,4 +999,3 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-05 |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | 2026-12-04 |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | 2026-12-04 |
-| 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | 2026-12-04 |

@@ -12,11 +12,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "0 ms",
-  "memory": "19.4 MB",
-  "submissionId": "2190536461",
-  "acceptedAt": "2026-11-06T06:41:18.504Z",
-  "updatedAt": "2026-11-06T06:41:19.752Z",
+  "runtime": "1 ms",
+  "memory": "19.1 MB",
+  "submissionId": "2211250903",
+  "acceptedAt": "2026-12-07T06:21:25.948Z",
+  "updatedAt": "2026-12-07T06:21:27.256Z",
   "url": "https://leetcode.com/problems/subsets/",
-  "version": 1
+  "version": 2
 }

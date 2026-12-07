@@ -6,9 +6,9 @@
 
 | Field | Value |
 | --- | --- |
-| Runtime | 0 ms |
-| Memory | 19.4 MB |
-| Submission Date | 2026-11-06T06:41:18.504Z |
+| Runtime | 1 ms |
+| Memory | 19.1 MB |
+| Submission Date | 2026-12-07T06:21:25.948Z |
 | Platform | leetcode |
 
 ## Problem Statement
@@ -60,19 +60,17 @@
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
         ans=[]
-        def backtrack(arr,i):
+        def f(i,arr):
             if(i==len(nums)):
                 ans.append(arr.copy())
                 return
             arr.append(nums[i])
-            
-            backtrack(arr,i+1)
+            f(i+1,arr)
             arr.pop()
-            backtrack(arr,i+1)
-        backtrack([],0)
+            f(i+1,arr)
+        f(0,[])
         return ans
-            
-                
+        
             
 ```
 
