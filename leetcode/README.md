@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**83** problems solved — 24 Easy · 56 Medium · 3 Hard
+**84** problems solved — 24 Easy · 56 Medium · 4 Hard
 
 ## Contents
 
@@ -66,6 +66,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Array, Math, Sorting |
+| 0502 | [IPO](0502-ipo/README.md) | Hard | Array, Greedy, Sorting, Heap (Priority Queue) |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | Math, Dynamic Programming, Recursion, Memoization |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | Tree, Depth-First Search, Binary Tree, DP on Trees |
@@ -190,18 +191,19 @@
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Array, Binary Search, Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 2583 | [Kth Largest Sum in a Binary Tree](2583-kth-largest-sum-in-a-binary-tree/README.md) | Tree, Breadth-First Search, Sorting, Binary Tree |
 
-### Hard (3)
+### Hard (4)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Array, Binary Search, Divide and Conquer |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Array, Dynamic Programming |
+| 0502 | [IPO](0502-ipo/README.md) | Array, Greedy, Sorting, Heap (Priority Queue) |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Array, Dynamic Programming, Greedy, Heap (Priority Queue) |
 
 ## By Topic
 
 <details>
-<summary>Array (44)</summary>
+<summary>Array (45)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -233,6 +235,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0502 | [IPO](0502-ipo/README.md) | Hard |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
@@ -542,7 +545,7 @@
 </details>
 
 <details>
-<summary>Greedy (11)</summary>
+<summary>Greedy (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -551,6 +554,7 @@
 | 0055 | [Jump Game](0055-jump-game/README.md) | Medium |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
+| 0502 | [IPO](0502-ipo/README.md) | Hard |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
@@ -589,13 +593,14 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (12)</summary>
+<summary>Heap (Priority Queue) (13)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
+| 0502 | [IPO](0502-ipo/README.md) | Hard |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
@@ -743,7 +748,7 @@
 </details>
 
 <details>
-<summary>Sorting (15)</summary>
+<summary>Sorting (16)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -753,6 +758,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0502 | [IPO](0502-ipo/README.md) | Hard |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 0692 | [Top K Frequent Words](0692-top-k-frequent-words/README.md) | Medium |
@@ -883,7 +889,7 @@
 ## By Language
 
 <details>
-<summary>python3 (83)</summary>
+<summary>python3 (84)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -939,6 +945,7 @@
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
+| 0502 | [IPO](0502-ipo/README.md) | Hard |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -977,6 +984,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0502 | [IPO](0502-ipo/README.md) | Hard | 2026-12-07 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-12-06 |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
@@ -991,4 +999,3 @@
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | 2026-12-04 |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy | 2026-12-04 |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium | 2026-12-04 |
-| 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium | 2026-12-04 |

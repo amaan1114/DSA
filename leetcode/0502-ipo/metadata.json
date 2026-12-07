@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "502",
+  "frontendId": "502",
+  "title": "IPO",
+  "slug": "ipo",
+  "difficulty": "Hard",
+  "topics": [
+    "Array",
+    "Greedy",
+    "Sorting",
+    "Heap (Priority Queue)"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "312 ms",
+  "memory": "44.9 MB",
+  "submissionId": "2211237098",
+  "acceptedAt": "2026-12-07T06:03:45.016Z",
+  "updatedAt": "2026-12-07T06:03:46.013Z",
+  "url": "https://leetcode.com/problems/ipo/",
+  "version": 1
+}

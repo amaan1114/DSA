@@ -1215,5 +1215,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T18:04:42.548Z"
+  },
+  {
+    "folderId": "leetcode/0502-ipo",
+    "frontendId": "502",
+    "title": "IPO",
+    "slug": "ipo",
+    "difficulty": "Hard",
+    "topics": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T06:03:45.016Z"
   }
 ]

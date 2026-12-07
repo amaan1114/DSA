@@ -43,7 +43,8 @@
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
     "leetcode/0871-minimum-number-of-refueling-stops",
     "leetcode/0198-house-robber",
-    "leetcode/0997-find-the-town-judge"
+    "leetcode/0997-find-the-town-judge",
+    "leetcode/0502-ipo"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -217,7 +218,8 @@
     "leetcode/0621-task-scheduler",
     "leetcode/0122-best-time-to-buy-and-sell-stock-ii",
     "leetcode/0767-reorganize-string",
-    "leetcode/0871-minimum-number-of-refueling-stops"
+    "leetcode/0871-minimum-number-of-refueling-stops",
+    "leetcode/0502-ipo"
   ],
   "Matrix": [
     "leetcode/0994-rotting-oranges",
@@ -274,7 +276,8 @@
     "leetcode/0658-find-k-closest-elements",
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
-    "leetcode/0767-reorganize-string"
+    "leetcode/0767-reorganize-string",
+    "leetcode/0502-ipo"
   ],
   "Recursion": [
     "leetcode/0050-powx-n",
@@ -366,7 +369,8 @@
     "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
     "leetcode/0767-reorganize-string",
     "leetcode/0871-minimum-number-of-refueling-stops",
-    "leetcode/0703-kth-largest-element-in-a-stream"
+    "leetcode/0703-kth-largest-element-in-a-stream",
+    "leetcode/0502-ipo"
   ],
   "Quickselect": [
     "leetcode/0215-kth-largest-element-in-an-array",
