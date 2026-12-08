@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "230",
+  "frontendId": "230",
+  "title": "Kth Smallest Element in a BST",
+  "slug": "kth-smallest-element-in-a-bst",
+  "difficulty": "Medium",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "22.3 MB",
+  "submissionId": "2211965441",
+  "acceptedAt": "2026-12-08T04:14:17.729Z",
+  "updatedAt": "2026-12-08T04:14:18.911Z",
+  "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+  "version": 1
+}

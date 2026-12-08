@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**85** problems solved — 24 Easy · 57 Medium · 4 Hard
+**86** problems solved — 24 Easy · 58 Medium · 4 Hard
 
 ## Contents
 
@@ -60,6 +60,7 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | String, Backtracking, Tree, Depth-First Search, Binary Tree |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
@@ -131,7 +132,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (57)
+### Medium (58)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -168,6 +169,7 @@
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
@@ -299,11 +301,12 @@
 </details>
 
 <details>
-<summary>Binary Search Tree (6)</summary>
+<summary>Binary Search Tree (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy |
@@ -313,7 +316,7 @@
 </details>
 
 <details>
-<summary>Binary Tree (23)</summary>
+<summary>Binary Tree (24)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -328,6 +331,7 @@
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -444,7 +448,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (19)</summary>
+<summary>Depth-First Search (20)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -458,6 +462,7 @@
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -828,7 +833,7 @@
 </details>
 
 <details>
-<summary>Tree (23)</summary>
+<summary>Tree (24)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -843,6 +848,7 @@
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
@@ -894,7 +900,7 @@
 ## By Language
 
 <details>
-<summary>python3 (85)</summary>
+<summary>python3 (86)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -944,6 +950,7 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
@@ -990,6 +997,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium | 2026-12-08 |
 | 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium | 2026-12-07 |
 | 0078 | [Subsets](0078-subsets/README.md) | Medium | 2026-12-07 |
 | 0502 | [IPO](0502-ipo/README.md) | Hard | 2026-12-07 |
@@ -1004,4 +1012,3 @@
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |
 | 0871 | [Minimum Number of Refueling Stops](0871-minimum-number-of-refueling-stops/README.md) | Hard | 2026-12-06 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-12-05 |
-| 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | 2026-12-04 |

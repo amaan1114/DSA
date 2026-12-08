@@ -1244,5 +1244,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T06:41:42.301Z"
+  },
+  {
+    "folderId": "leetcode/0230-kth-smallest-element-in-a-bst",
+    "frontendId": "230",
+    "title": "Kth Smallest Element in a BST",
+    "slug": "kth-smallest-element-in-a-bst",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T04:14:17.729Z"
   }
 ]

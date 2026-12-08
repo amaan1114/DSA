@@ -146,7 +146,8 @@
     "leetcode/0703-kth-largest-element-in-a-stream",
     "leetcode/0257-binary-tree-paths",
     "leetcode/0701-insert-into-a-binary-search-tree",
-    "leetcode/0938-range-sum-of-bst"
+    "leetcode/0938-range-sum-of-bst",
+    "leetcode/0230-kth-smallest-element-in-a-bst"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -167,7 +168,8 @@
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
     "leetcode/0257-binary-tree-paths",
-    "leetcode/0938-range-sum-of-bst"
+    "leetcode/0938-range-sum-of-bst",
+    "leetcode/0230-kth-smallest-element-in-a-bst"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -206,7 +208,8 @@
     "leetcode/0703-kth-largest-element-in-a-stream",
     "leetcode/0257-binary-tree-paths",
     "leetcode/0701-insert-into-a-binary-search-tree",
-    "leetcode/0938-range-sum-of-bst"
+    "leetcode/0938-range-sum-of-bst",
+    "leetcode/0230-kth-smallest-element-in-a-bst"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -343,7 +346,8 @@
     "leetcode/0700-search-in-a-binary-search-tree",
     "leetcode/0703-kth-largest-element-in-a-stream",
     "leetcode/0701-insert-into-a-binary-search-tree",
-    "leetcode/0938-range-sum-of-bst"
+    "leetcode/0938-range-sum-of-bst",
+    "leetcode/0230-kth-smallest-element-in-a-bst"
   ],
   "Design": [
     "leetcode/2013-detect-squares",
