@@ -86,6 +86,7 @@
     "leetcode/0502-ipo",
     "leetcode/0784-letter-case-permutation",
     "leetcode/0230-kth-smallest-element-in-a-bst",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
   ]
 }
