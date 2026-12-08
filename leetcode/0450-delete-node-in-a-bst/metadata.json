@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "450",
+  "frontendId": "450",
+  "title": "Delete Node in a BST",
+  "slug": "delete-node-in-a-bst",
+  "difficulty": "Medium",
+  "topics": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1 ms",
+  "memory": "22.2 MB",
+  "submissionId": "2212713649",
+  "acceptedAt": "2026-12-08T23:17:12.755Z",
+  "updatedAt": "2026-12-08T23:17:13.839Z",
+  "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+  "version": 1
+}

@@ -150,7 +150,8 @@
     "leetcode/0938-range-sum-of-bst",
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
+    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
+    "leetcode/0450-delete-node-in-a-bst"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -217,7 +218,8 @@
     "leetcode/0938-range-sum-of-bst",
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
+    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
+    "leetcode/0450-delete-node-in-a-bst"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -358,7 +360,8 @@
     "leetcode/0938-range-sum-of-bst",
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
+    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
+    "leetcode/0450-delete-node-in-a-bst"
   ],
   "Design": [
     "leetcode/2013-detect-squares",

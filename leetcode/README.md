@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**88** problems solved — 25 Easy · 59 Medium · 4 Hard
+**89** problems solved — 25 Easy · 60 Medium · 4 Hard
 
 ## Contents
 
@@ -66,6 +66,7 @@
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | String, Backtracking, Tree, Depth-First Search, Binary Tree |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium | Tree, Binary Search Tree, Binary Tree |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | Array, Math, Sorting |
 | 0502 | [IPO](0502-ipo/README.md) | Hard | Array, Greedy, Sorting, Heap (Priority Queue) |
@@ -135,7 +136,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (59)
+### Medium (60)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -177,6 +178,7 @@
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Tree, Binary Search Tree, Binary Tree |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Array, Greedy, Sorting |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Array, Math, Sorting |
 | 0518 | [Coin Change II](0518-coin-change-ii/README.md) | Array, Dynamic Programming, Knapsack Problem, Complete Knapsack |
@@ -306,13 +308,14 @@
 </details>
 
 <details>
-<summary>Binary Search Tree (9)</summary>
+<summary>Binary Search Tree (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/README.md) | Medium |
 | 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium |
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
 | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/README.md) | Easy |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium |
@@ -323,7 +326,7 @@
 </details>
 
 <details>
-<summary>Binary Tree (26)</summary>
+<summary>Binary Tree (27)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -342,6 +345,7 @@
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
@@ -847,7 +851,7 @@
 </details>
 
 <details>
-<summary>Tree (26)</summary>
+<summary>Tree (27)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -866,6 +870,7 @@
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
@@ -917,7 +922,7 @@
 ## By Language
 
 <details>
-<summary>python3 (88)</summary>
+<summary>python3 (89)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -973,6 +978,7 @@
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium |
 | 0502 | [IPO](0502-ipo/README.md) | Hard |
@@ -1016,6 +1022,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium | 2026-12-08 |
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium | 2026-12-08 |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-08 |
 | 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/README.md) | Medium | 2026-12-08 |
@@ -1030,4 +1037,3 @@
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | 2026-12-06 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-12-06 |
 | 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-12-06 |
-| 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Easy | 2026-12-06 |

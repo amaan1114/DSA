@@ -1294,5 +1294,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T16:59:23.777Z"
+  },
+  {
+    "folderId": "leetcode/0450-delete-node-in-a-bst",
+    "frontendId": "450",
+    "title": "Delete Node in a BST",
+    "slug": "delete-node-in-a-bst",
+    "difficulty": "Medium",
+    "topics": [
+      "Tree",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T23:17:12.755Z"
   }
 ]
