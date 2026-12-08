@@ -66,7 +66,8 @@
     "leetcode/0567-permutation-in-string",
     "leetcode/0763-partition-labels",
     "leetcode/0125-valid-palindrome",
-    "leetcode/0658-find-k-closest-elements"
+    "leetcode/0658-find-k-closest-elements",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "String": [
     "leetcode/0005-longest-palindromic-substring",
@@ -147,7 +148,8 @@
     "leetcode/0257-binary-tree-paths",
     "leetcode/0701-insert-into-a-binary-search-tree",
     "leetcode/0938-range-sum-of-bst",
-    "leetcode/0230-kth-smallest-element-in-a-bst"
+    "leetcode/0230-kth-smallest-element-in-a-bst",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -169,7 +171,8 @@
     "leetcode/0111-minimum-depth-of-binary-tree",
     "leetcode/0257-binary-tree-paths",
     "leetcode/0938-range-sum-of-bst",
-    "leetcode/0230-kth-smallest-element-in-a-bst"
+    "leetcode/0230-kth-smallest-element-in-a-bst",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -183,7 +186,8 @@
     "leetcode/0226-invert-binary-tree",
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
-    "leetcode/0111-minimum-depth-of-binary-tree"
+    "leetcode/0111-minimum-depth-of-binary-tree",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Binary Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -209,7 +213,8 @@
     "leetcode/0257-binary-tree-paths",
     "leetcode/0701-insert-into-a-binary-search-tree",
     "leetcode/0938-range-sum-of-bst",
-    "leetcode/0230-kth-smallest-element-in-a-bst"
+    "leetcode/0230-kth-smallest-element-in-a-bst",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -264,7 +269,8 @@
     "leetcode/0347-top-k-frequent-elements",
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0767-reorganize-string",
-    "leetcode/0997-find-the-town-judge"
+    "leetcode/0997-find-the-town-judge",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",
@@ -347,7 +353,8 @@
     "leetcode/0703-kth-largest-element-in-a-stream",
     "leetcode/0701-insert-into-a-binary-search-tree",
     "leetcode/0938-range-sum-of-bst",
-    "leetcode/0230-kth-smallest-element-in-a-bst"
+    "leetcode/0230-kth-smallest-element-in-a-bst",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ],
   "Design": [
     "leetcode/2013-detect-squares",

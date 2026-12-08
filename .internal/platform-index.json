@@ -85,6 +85,7 @@
     "leetcode/0938-range-sum-of-bst",
     "leetcode/0502-ipo",
     "leetcode/0784-letter-case-permutation",
-    "leetcode/0230-kth-smallest-element-in-a-bst"
+    "leetcode/0230-kth-smallest-element-in-a-bst",
+    "leetcode/0653-two-sum-iv-input-is-a-bst"
   ]
 }
