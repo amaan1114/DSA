@@ -88,6 +88,7 @@
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
-    "leetcode/0450-delete-node-in-a-bst"
+    "leetcode/0450-delete-node-in-a-bst",
+    "leetcode/0113-path-sum-ii"
   ]
 }

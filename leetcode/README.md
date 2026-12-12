@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**89** problems solved — 25 Easy · 60 Medium · 4 Hard
+**90** problems solved — 25 Easy · 61 Medium · 4 Hard
 
 ## Contents
 
@@ -49,6 +49,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium | Backtracking, Tree, Depth-First Search, Binary Tree |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Array, Dynamic Programming |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium | Array, Dynamic Programming, Greedy |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
@@ -136,7 +137,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (60)
+### Medium (61)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -168,6 +169,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Tree, Breadth-First Search, Binary Tree |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Backtracking, Tree, Depth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
@@ -266,7 +268,7 @@
 </details>
 
 <details>
-<summary>Backtracking (10)</summary>
+<summary>Backtracking (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -277,6 +279,7 @@
 | 0078 | [Subsets](0078-subsets/README.md) | Medium |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
 | 0090 | [Subsets II](0090-subsets-ii/README.md) | Medium |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
 | 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
@@ -326,7 +329,7 @@
 </details>
 
 <details>
-<summary>Binary Tree (27)</summary>
+<summary>Binary Tree (28)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -338,6 +341,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
@@ -462,7 +466,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (22)</summary>
+<summary>Depth-First Search (23)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -472,6 +476,7 @@
 | 0100 | [Same Tree](0100-same-tree/README.md) | Easy |
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
@@ -851,7 +856,7 @@
 </details>
 
 <details>
-<summary>Tree (27)</summary>
+<summary>Tree (28)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -863,6 +868,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
@@ -922,7 +928,7 @@
 ## By Language
 
 <details>
-<summary>python3 (89)</summary>
+<summary>python3 (90)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -961,6 +967,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/README.md) | Easy |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
@@ -1022,6 +1029,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium | 2026-12-12 |
 | 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium | 2026-12-08 |
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium | 2026-12-08 |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-08 |
@@ -1036,4 +1044,3 @@
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | 2026-12-06 |
 | 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | 2026-12-06 |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | 2026-12-06 |
-| 0070 | [Climbing Stairs](0070-climbing-stairs/README.md) | Easy | 2026-12-06 |

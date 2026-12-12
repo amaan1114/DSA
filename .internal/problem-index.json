@@ -1308,5 +1308,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T23:17:12.755Z"
+  },
+  {
+    "folderId": "leetcode/0113-path-sum-ii",
+    "frontendId": "113",
+    "title": "Path Sum II",
+    "slug": "path-sum-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Backtracking",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-12T15:50:03.968Z"
   }
 ]

@@ -151,7 +151,8 @@
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
-    "leetcode/0450-delete-node-in-a-bst"
+    "leetcode/0450-delete-node-in-a-bst",
+    "leetcode/0113-path-sum-ii"
   ],
   "Depth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -175,7 +176,8 @@
     "leetcode/0938-range-sum-of-bst",
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
+    "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
+    "leetcode/0113-path-sum-ii"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -219,7 +221,8 @@
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
-    "leetcode/0450-delete-node-in-a-bst"
+    "leetcode/0450-delete-node-in-a-bst",
+    "leetcode/0113-path-sum-ii"
   ],
   "Greedy": [
     "leetcode/0011-container-with-most-water",
@@ -258,7 +261,8 @@
     "leetcode/0090-subsets-ii",
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0257-binary-tree-paths",
-    "leetcode/0784-letter-case-permutation"
+    "leetcode/0784-letter-case-permutation",
+    "leetcode/0113-path-sum-ii"
   ],
   "Bracket Sequences": [
     "leetcode/0022-generate-parentheses"
