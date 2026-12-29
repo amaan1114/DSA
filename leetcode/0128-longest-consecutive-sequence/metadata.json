@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "128",
+  "frontendId": "128",
+  "title": "Longest Consecutive Sequence",
+  "slug": "longest-consecutive-sequence",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "56 ms",
+  "memory": "36.6 MB",
+  "submissionId": "2227192786",
+  "acceptedAt": "2026-12-29T07:04:27.515Z",
+  "updatedAt": "2026-12-29T07:04:28.574Z",
+  "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+  "version": 1
+}

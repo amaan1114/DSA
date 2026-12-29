@@ -44,7 +44,8 @@
     "leetcode/0871-minimum-number-of-refueling-stops",
     "leetcode/0198-house-robber",
     "leetcode/0997-find-the-town-judge",
-    "leetcode/0502-ipo"
+    "leetcode/0502-ipo",
+    "leetcode/0128-longest-consecutive-sequence"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -279,7 +280,8 @@
     "leetcode/0692-top-k-frequent-words",
     "leetcode/0767-reorganize-string",
     "leetcode/0997-find-the-town-judge",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/0128-longest-consecutive-sequence"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",
@@ -335,7 +337,8 @@
   ],
   "Union-Find": [
     "leetcode/0547-number-of-provinces",
-    "leetcode/0200-number-of-islands"
+    "leetcode/0200-number-of-islands",
+    "leetcode/0128-longest-consecutive-sequence"
   ],
   "Graph Theory": [
     "leetcode/0547-number-of-provinces",
