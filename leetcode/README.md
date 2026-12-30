@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**91** problems solved — 25 Easy · 62 Medium · 4 Hard
+**92** problems solved — 25 Easy · 63 Medium · 4 Hard
 
 ## Contents
 
@@ -55,6 +55,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard | Array, Dynamic Programming |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy | Two Pointers, String |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | Array, Hash Table, Union-Find |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | String, Dynamic Programming, Backtracking |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
@@ -138,7 +139,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (62)
+### Medium (63)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -173,6 +174,7 @@
 | 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Backtracking, Tree, Depth-First Search, Binary Tree |
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Array, Dynamic Programming, Greedy |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Array, Hash Table, Union-Find |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
@@ -217,7 +219,7 @@
 ## By Topic
 
 <details>
-<summary>Array (46)</summary>
+<summary>Array (47)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -243,6 +245,7 @@
 | 0122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii/README.md) | Medium |
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium |
@@ -388,7 +391,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (13)</summary>
+<summary>Breadth-First Search (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -398,6 +401,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
@@ -469,7 +473,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (23)</summary>
+<summary>Depth-First Search (24)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -480,6 +484,7 @@
 | 0101 | [Symmetric Tree](0101-symmetric-tree/README.md) | Easy |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
 | 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
@@ -714,7 +719,7 @@
 </details>
 
 <details>
-<summary>Matrix (11)</summary>
+<summary>Matrix (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -725,6 +730,7 @@
 | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium |
 | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/README.md) | Medium |
 | 0079 | [Word Search](0079-word-search/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -920,11 +926,12 @@
 </details>
 
 <details>
-<summary>Union-Find (3)</summary>
+<summary>Union-Find (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
 
@@ -933,7 +940,7 @@
 ## By Language
 
 <details>
-<summary>python3 (91)</summary>
+<summary>python3 (92)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -978,6 +985,7 @@
 | 0123 | [Best Time to Buy and Sell Stock III](0123-best-time-to-buy-and-sell-stock-iii/README.md) | Hard |
 | 0125 | [Valid Palindrome](0125-valid-palindrome/README.md) | Easy |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
@@ -1035,6 +1043,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-30 |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | 2026-12-29 |
 | 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium | 2026-12-12 |
 | 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium | 2026-12-08 |
@@ -1049,4 +1058,3 @@
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium | 2026-12-06 |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | 2026-12-06 |
-| 0703 | [Kth Largest Element in a Stream](0703-kth-largest-element-in-a-stream/README.md) | Easy | 2026-12-06 |

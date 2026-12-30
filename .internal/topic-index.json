@@ -45,7 +45,8 @@
     "leetcode/0198-house-robber",
     "leetcode/0997-find-the-town-judge",
     "leetcode/0502-ipo",
-    "leetcode/0128-longest-consecutive-sequence"
+    "leetcode/0128-longest-consecutive-sequence",
+    "leetcode/0130-surrounded-regions"
   ],
   "Binary Search": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -178,7 +179,8 @@
     "leetcode/0230-kth-smallest-element-in-a-bst",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
-    "leetcode/0113-path-sum-ii"
+    "leetcode/0113-path-sum-ii",
+    "leetcode/0130-surrounded-regions"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -193,7 +195,8 @@
     "leetcode/0101-symmetric-tree",
     "leetcode/0100-same-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/0130-surrounded-regions"
   ],
   "Binary Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -250,7 +253,8 @@
     "leetcode/0074-search-a-2d-matrix",
     "leetcode/0079-word-search",
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
-    "leetcode/0378-kth-smallest-element-in-a-sorted-matrix"
+    "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
+    "leetcode/0130-surrounded-regions"
   ],
   "Backtracking": [
     "leetcode/0022-generate-parentheses",
@@ -338,7 +342,8 @@
   "Union-Find": [
     "leetcode/0547-number-of-provinces",
     "leetcode/0200-number-of-islands",
-    "leetcode/0128-longest-consecutive-sequence"
+    "leetcode/0128-longest-consecutive-sequence",
+    "leetcode/0130-surrounded-regions"
   ],
   "Graph Theory": [
     "leetcode/0547-number-of-provinces",

@@ -90,6 +90,7 @@
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
     "leetcode/0450-delete-node-in-a-bst",
     "leetcode/0113-path-sum-ii",
-    "leetcode/0128-longest-consecutive-sequence"
+    "leetcode/0128-longest-consecutive-sequence",
+    "leetcode/0130-surrounded-regions"
   ]
 }
