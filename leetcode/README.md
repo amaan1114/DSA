@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**92** problems solved — 25 Easy · 63 Medium · 4 Hard
+**93** problems solved — 25 Easy · 64 Medium · 4 Hard
 
 ## Contents
 
@@ -57,6 +57,7 @@
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | Array, Hash Table, Union-Find |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium | String, Dynamic Programming, Backtracking |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium | Hash Table, Depth-First Search, Breadth-First Search, Graph Theory |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy | Stack, Tree, Depth-First Search, Binary Tree |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium | Array, Dynamic Programming |
@@ -139,7 +140,7 @@
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
-### Medium (63)
+### Medium (64)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -176,6 +177,7 @@
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Array, Hash Table, Union-Find |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | String, Dynamic Programming, Backtracking |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Hash Table, Depth-First Search, Breadth-First Search, Graph Theory |
 | 0198 | [House Robber](0198-house-robber/README.md) | Array, Dynamic Programming |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect |
@@ -391,7 +393,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (14)</summary>
+<summary>Breadth-First Search (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -402,6 +404,7 @@
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Easy |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
@@ -473,7 +476,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (24)</summary>
+<summary>Depth-First Search (25)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -485,6 +488,7 @@
 | 0111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree/README.md) | Easy |
 | 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
@@ -573,10 +577,11 @@
 </details>
 
 <details>
-<summary>Graph Theory (2)</summary>
+<summary>Graph Theory (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium |
 | 0547 | [Number of Provinces](0547-number-of-provinces/README.md) | Medium |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
 
@@ -612,7 +617,7 @@
 </details>
 
 <details>
-<summary>Hash Table (13)</summary>
+<summary>Hash Table (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -620,6 +625,7 @@
 | 0049 | [Group Anagrams](0049-group-anagrams/README.md) | Medium |
 | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/README.md) | Medium |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0567 | [Permutation in String](0567-permutation-in-string/README.md) | Medium |
 | 0621 | [Task Scheduler](0621-task-scheduler/README.md) | Medium |
@@ -940,7 +946,7 @@
 ## By Language
 
 <details>
-<summary>python3 (92)</summary>
+<summary>python3 (93)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -987,6 +993,7 @@
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/README.md) | Medium |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium |
 | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/README.md) | Easy |
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Easy |
 | 0198 | [House Robber](0198-house-robber/README.md) | Medium |
@@ -1043,6 +1050,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium | 2026-12-31 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-30 |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | 2026-12-29 |
 | 0113 | [Path Sum II](0113-path-sum-ii/README.md) | Medium | 2026-12-12 |
@@ -1057,4 +1065,3 @@
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
 | 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium | 2026-12-06 |
-| 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | 2026-12-06 |

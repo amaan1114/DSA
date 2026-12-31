@@ -180,7 +180,8 @@
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree",
     "leetcode/0113-path-sum-ii",
-    "leetcode/0130-surrounded-regions"
+    "leetcode/0130-surrounded-regions",
+    "leetcode/0133-clone-graph"
   ],
   "Breadth-First Search": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -196,7 +197,8 @@
     "leetcode/0100-same-tree",
     "leetcode/0111-minimum-depth-of-binary-tree",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0130-surrounded-regions"
+    "leetcode/0130-surrounded-regions",
+    "leetcode/0133-clone-graph"
   ],
   "Binary Tree": [
     "leetcode/1448-count-good-nodes-in-binary-tree",
@@ -285,7 +287,8 @@
     "leetcode/0767-reorganize-string",
     "leetcode/0997-find-the-town-judge",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0128-longest-consecutive-sequence"
+    "leetcode/0128-longest-consecutive-sequence",
+    "leetcode/0133-clone-graph"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",
@@ -347,7 +350,8 @@
   ],
   "Graph Theory": [
     "leetcode/0547-number-of-provinces",
-    "leetcode/0997-find-the-town-judge"
+    "leetcode/0997-find-the-town-judge",
+    "leetcode/0133-clone-graph"
   ],
   "Knapsack Problem": [
     "leetcode/0518-coin-change-ii"

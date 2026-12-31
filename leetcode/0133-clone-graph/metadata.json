@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "133",
+  "frontendId": "133",
+  "title": "Clone Graph",
+  "slug": "clone-graph",
+  "difficulty": "Medium",
+  "topics": [
+    "Hash Table",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "55 ms",
+  "memory": "20 MB",
+  "submissionId": "2228606331",
+  "acceptedAt": "2026-12-31T05:15:31.385Z",
+  "updatedAt": "2026-12-31T05:15:32.602Z",
+  "url": "https://leetcode.com/problems/clone-graph/",
+  "version": 1
+}
