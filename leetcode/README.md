@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**93** problems solved — 25 Easy · 64 Medium · 4 Hard
+**94** problems solved — 26 Easy · 64 Medium · 4 Hard
 
 ## Contents
 
@@ -68,6 +68,7 @@
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy | String, Backtracking, Tree, Depth-First Search, Binary Tree |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy | Binary Search, Interactive |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium | Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium | Tree, Binary Search Tree, Binary Tree |
@@ -110,7 +111,7 @@
 
 ## By Difficulty
 
-### Easy (25)
+### Easy (26)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -126,6 +127,7 @@
 | 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/README.md) | Stack, Tree, Depth-First Search, Binary Tree |
 | 0226 | [Invert Binary Tree](0226-invert-binary-tree/README.md) | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | String, Backtracking, Tree, Depth-First Search, Binary Tree |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Binary Search, Interactive |
 | 0509 | [Fibonacci Number](0509-fibonacci-number/README.md) | Math, Dynamic Programming, Recursion, Memoization |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/README.md) | Tree, Depth-First Search, String Matching, Binary Tree, Hash Function |
@@ -305,12 +307,13 @@
 </details>
 
 <details>
-<summary>Binary Search (6)</summary>
+<summary>Binary Search (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0004 | [Median of Two Sorted Arrays](0004-median-of-two-sorted-arrays/README.md) | Hard |
 | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/README.md) | Medium |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0658 | [Find K Closest Elements](0658-find-k-closest-elements/README.md) | Medium |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
@@ -669,6 +672,15 @@
 </details>
 
 <details>
+<summary>Interactive (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy |
+
+</details>
+
+<details>
 <summary>K-D Tree (1)</summary>
 
 | # | Title | Difficulty |
@@ -946,7 +958,7 @@
 ## By Language
 
 <details>
-<summary>python3 (93)</summary>
+<summary>python3 (94)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -1004,6 +1016,7 @@
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0257 | [Binary Tree Paths](0257-binary-tree-paths/README.md) | Easy |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy |
 | 0347 | [Top K Frequent Elements](0347-top-k-frequent-elements/README.md) | Medium |
 | 0378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix/README.md) | Medium |
 | 0450 | [Delete Node in a BST](0450-delete-node-in-a-bst/README.md) | Medium |
@@ -1050,6 +1063,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy | 2027-01-01 |
 | 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium | 2026-12-31 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-30 |
 | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/README.md) | Medium | 2026-12-29 |
@@ -1064,4 +1078,3 @@
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-12-06 |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |
-| 0701 | [Insert into a Binary Search Tree](0701-insert-into-a-binary-search-tree/README.md) | Medium | 2026-12-06 |

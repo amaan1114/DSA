@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "278",
+  "frontendId": "278",
+  "title": "First Bad Version",
+  "slug": "first-bad-version",
+  "difficulty": "Easy",
+  "topics": [
+    "Binary Search",
+    "Interactive"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "41 ms",
+  "memory": "19.4 MB",
+  "submissionId": "2229269975",
+  "acceptedAt": "2027-01-01T06:41:15.696Z",
+  "updatedAt": "2027-01-01T06:41:16.683Z",
+  "url": "https://leetcode.com/problems/first-bad-version/",
+  "version": 1
+}

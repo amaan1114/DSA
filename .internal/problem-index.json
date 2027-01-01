@@ -1368,5 +1368,18 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-31T05:15:31.385Z"
+  },
+  {
+    "folderId": "leetcode/0278-first-bad-version",
+    "frontendId": "278",
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "difficulty": "Easy",
+    "topics": [
+      "Binary Search",
+      "Interactive"
+    ],
+    "language": "python3",
+    "acceptedAt": "2027-01-01T06:41:15.696Z"
   }
 ]

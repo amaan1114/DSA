@@ -54,7 +54,8 @@
     "leetcode/2476-closest-nodes-queries-in-a-binary-search-tree",
     "leetcode/0658-find-k-closest-elements",
     "leetcode/1337-the-k-weakest-rows-in-a-matrix",
-    "leetcode/0378-kth-smallest-element-in-a-sorted-matrix"
+    "leetcode/0378-kth-smallest-element-in-a-sorted-matrix",
+    "leetcode/0278-first-bad-version"
   ],
   "Divide and Conquer": [
     "leetcode/0004-median-of-two-sorted-arrays",
@@ -439,5 +440,8 @@
   "Lowest Common Ancestor": [
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree"
+  ],
+  "Interactive": [
+    "leetcode/0278-first-bad-version"
   ]
 }

@@ -92,6 +92,7 @@
     "leetcode/0113-path-sum-ii",
     "leetcode/0128-longest-consecutive-sequence",
     "leetcode/0130-surrounded-regions",
-    "leetcode/0133-clone-graph"
+    "leetcode/0133-clone-graph",
+    "leetcode/0278-first-bad-version"
   ]
 }
