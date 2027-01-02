@@ -87,7 +87,8 @@
     "leetcode/0131-palindrome-partitioning",
     "leetcode/0767-reorganize-string",
     "leetcode/0257-binary-tree-paths",
-    "leetcode/0784-letter-case-permutation"
+    "leetcode/0784-letter-case-permutation",
+    "leetcode/1796-second-largest-digit-in-a-string"
   ],
   "Dynamic Programming": [
     "leetcode/0005-longest-palindromic-substring",
@@ -289,7 +290,8 @@
     "leetcode/0997-find-the-town-judge",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0128-longest-consecutive-sequence",
-    "leetcode/0133-clone-graph"
+    "leetcode/0133-clone-graph",
+    "leetcode/1796-second-largest-digit-in-a-string"
   ],
   "Sorting": [
     "leetcode/0049-group-anagrams",

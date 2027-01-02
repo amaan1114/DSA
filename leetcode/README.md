@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**94** problems solved — 26 Easy · 64 Medium · 4 Hard
+**95** problems solved — 27 Easy · 64 Medium · 4 Hard
 
 ## Contents
 
@@ -103,6 +103,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium | Tree, Depth-First Search, Breadth-First Search, Binary Tree |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Easy | Hash Table, String |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium | Array, Greedy, Sorting, Counting Sort |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium | Array, Hash Table, Design, Counting, Data Stream |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium | Array, Binary Search, Tree, Depth-First Search, Binary Search Tree, Binary Tree |
@@ -111,7 +112,7 @@
 
 ## By Difficulty
 
-### Easy (26)
+### Easy (27)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -140,6 +141,7 @@
 | 1046 | [Last Stone Weight](1046-last-stone-weight/README.md) | Array, Heap (Priority Queue) |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Array, Binary Search, Sorting, Heap (Priority Queue), Matrix |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Hash Table, String |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/README.md) | Array, Math |
 
 ### Medium (64)
@@ -620,7 +622,7 @@
 </details>
 
 <details>
-<summary>Hash Table (14)</summary>
+<summary>Hash Table (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -637,6 +639,7 @@
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Easy |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 
 </details>
@@ -843,7 +846,7 @@
 </details>
 
 <details>
-<summary>String (15)</summary>
+<summary>String (16)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -862,6 +865,7 @@
 | 0763 | [Partition Labels](0763-partition-labels/README.md) | Medium |
 | 0767 | [Reorganize String](0767-reorganize-string/README.md) | Medium |
 | 0784 | [Letter Case Permutation](0784-letter-case-permutation/README.md) | Medium |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Easy |
 
 </details>
 
@@ -958,7 +962,7 @@
 ## By Language
 
 <details>
-<summary>python3 (94)</summary>
+<summary>python3 (95)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -1051,6 +1055,7 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1337 | [The K Weakest Rows in a Matrix](1337-the-k-weakest-rows-in-a-matrix/README.md) | Easy |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree/README.md) | Medium |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Easy |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 2013 | [Detect Squares](2013-detect-squares/README.md) | Medium |
 | 2476 | [Closest Nodes Queries in a Binary Search Tree](2476-closest-nodes-queries-in-a-binary-search-tree/README.md) | Medium |
@@ -1063,6 +1068,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/README.md) | Easy | 2027-01-02 |
 | 0278 | [First Bad Version](0278-first-bad-version/README.md) | Easy | 2027-01-01 |
 | 0133 | [Clone Graph](0133-clone-graph/README.md) | Medium | 2026-12-31 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-30 |
@@ -1077,4 +1083,3 @@
 | 0502 | [IPO](0502-ipo/README.md) | Hard | 2026-12-07 |
 | 0215 | [Kth Largest Element in an Array](0215-kth-largest-element-in-an-array/README.md) | Medium | 2026-12-06 |
 | 0938 | [Range Sum of BST](0938-range-sum-of-bst/README.md) | Easy | 2026-12-06 |
-| 0997 | [Find the Town Judge](0997-find-the-town-judge/README.md) | Easy | 2026-12-06 |

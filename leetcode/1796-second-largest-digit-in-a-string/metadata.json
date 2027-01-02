@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "1904",
+  "frontendId": "1796",
+  "title": "Second Largest Digit in a String",
+  "slug": "second-largest-digit-in-a-string",
+  "difficulty": "Easy",
+  "topics": [
+    "Hash Table",
+    "String"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "5 ms",
+  "memory": "19.4 MB",
+  "submissionId": "2229944353",
+  "acceptedAt": "2027-01-02T05:20:59.048Z",
+  "updatedAt": "2027-01-02T05:20:59.964Z",
+  "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+  "version": 1
+}

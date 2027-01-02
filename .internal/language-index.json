@@ -93,6 +93,7 @@
     "leetcode/0128-longest-consecutive-sequence",
     "leetcode/0130-surrounded-regions",
     "leetcode/0133-clone-graph",
-    "leetcode/0278-first-bad-version"
+    "leetcode/0278-first-bad-version",
+    "leetcode/1796-second-largest-digit-in-a-string"
   ]
 }
