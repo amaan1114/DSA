@@ -1,5 +1,5 @@
-# Runtime: 5 ms
-# Memory: 19.4 MB
+# Runtime: 3 ms
+# Memory: 19.7 MB
 
 class Solution:
     def secondHighest(self, s: str) -> int:

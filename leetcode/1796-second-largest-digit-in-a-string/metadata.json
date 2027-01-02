@@ -11,11 +11,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "5 ms",
-  "memory": "19.4 MB",
-  "submissionId": "2229944353",
-  "acceptedAt": "2027-01-02T05:20:59.048Z",
-  "updatedAt": "2027-01-02T05:20:59.964Z",
+  "runtime": "3 ms",
+  "memory": "19.7 MB",
+  "submissionId": "2229944462",
+  "acceptedAt": "2027-01-02T05:21:08.181Z",
+  "updatedAt": "2027-01-02T05:51:31.966Z",
   "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
-  "version": 1
+  "version": 2
 }
